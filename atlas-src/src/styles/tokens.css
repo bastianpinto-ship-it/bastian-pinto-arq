@@ -1,0 +1,13 @@
+:root {
+  --paper: #f3f1ea;
+  --ink: #1e1c24;
+  --violet: #4433b8;
+  --violet-soft: #8f86d6;
+  --coral: #d9513c;
+  --muted: #5e5b66;
+  --hair: #cfcbd9;
+  --panel: #ece9e1;
+  --map-bg: #fbfaf6;
+  --sans: 'IBM Plex Sans Condensed', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+}

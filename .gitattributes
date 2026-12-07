@@ -1,0 +1,3 @@
+**/data/public/*.json -text
+*.png -text
+*.woff2 -text

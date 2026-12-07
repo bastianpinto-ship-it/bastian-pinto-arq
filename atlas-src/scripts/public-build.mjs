@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {build} from 'vite';
+const root=process.cwd(),dataDir=path.join(root,'public/data/public');
+const authorization=JSON.parse(fs.readFileSync(path.join(dataDir,'authorization.json'),'utf8'));
+if(authorization.autorizado!==true||authorization.version!==2)throw Error('Falta autorización pública explícita');
+const allowed=['authorization.json','explorer.json','laminas.json'];
+for(const file of fs.readdirSync(dataDir))if(!allowed.includes(file))throw Error('Archivo público no permitido: '+file);
+for(const file of ['explorer.json','laminas.json']){
+ const bytes=fs.readFileSync(path.join(dataDir,file));
+ if(crypto.createHash('sha256').update(bytes).digest('hex')!==authorization.datasets[file])throw Error('Dataset modificado sin auditar: '+file);
+ const obj=JSON.parse(bytes);
+ const forbidden=/^(rut|titular|nombre|codigo_vu_|objectid|excel_row|code|retc_code|cantidad_t_raw|cantidad_parseada_no_validada)$/i;
+ const check=v=>{if(Array.isArray(v))v.forEach(check);else if(v&&typeof v==='object')for(const [k,value]of Object.entries(v)){if(forbidden.test(k))throw Error('Campo privado: '+k);check(value);}};
+ check(obj);
+}
+fs.mkdirSync(path.join(root,'.tmp'),{recursive:true});
+const stage=fs.mkdtempSync(path.join(root,'.tmp/public-staging-'));
+fs.mkdirSync(path.join(stage,'data/public'),{recursive:true});
+fs.mkdirSync(path.join(stage,'data/context'),{recursive:true});
+for(const file of allowed)fs.copyFileSync(path.join(dataDir,file),path.join(stage,'data/public',file));
+fs.copyFileSync('public/data/context/south-america.geojson',path.join(stage,'data/context/south-america.geojson'));
+fs.copyFileSync('public/favicon.svg',path.join(stage,'favicon.svg'));
+process.env.VITE_ATLAS_PUBLIC='true';
+process.env.VITE_ATLAS_DATA_PATH='data/public';
+await build({base:process.env.VITE_BASE_PATH||'./',publicDir:stage,build:{outDir:'dist-public',emptyOutDir:true}});
+if(fs.existsSync('dist-public/data/local'))throw Error('La salida pública contiene datos locales');
+const files=fs.readdirSync('dist-public/data/public');
+if(files.length!==3)throw Error('Salida pública inesperada');
+console.log('Build público auditado. Sin public/data/local; hashes autorizados verificados.');

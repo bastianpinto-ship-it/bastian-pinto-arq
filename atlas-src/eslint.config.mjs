@@ -1,0 +1,2 @@
+import babelParser from '@babel/eslint-parser';
+export default [{ignores:['node_modules/**','dist/**','datos_privados/**','test-results/**','.npm-cache/**','.tmp/**']},{files:['src/**/*.ts','src/**/*.tsx','tests/**/*.ts'],languageOptions:{parser:babelParser,parserOptions:{requireConfigFile:false,babelOptions:{parserOpts:{plugins:['typescript','jsx']}}}},rules:{'no-debugger':'error','no-unreachable':'error','no-constant-condition':['error',{checkLoops:false}]}}];

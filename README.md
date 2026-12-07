@@ -1,5 +1,39 @@
 # Bastián Pinto ARQ
 
-Portafolio de Bastián Pinto Gallardo: arquitectura, investigación territorial y visualización de datos.
+Portafolio de **Bastián Pinto Gallardo**: arquitectura, investigación territorial y visualización de datos.
 
-Publicación inicial del Chile Environmental Atlas con agregados geográficos autorizados. Originales, RUT e identificadores fuente permanecen privados.
+- **Chile Environmental Atlas**: atlas interactivo con seis láminas, mapas, filtros, series e hipótesis IMTA, derivado de la tesis «Infraestructura regenerativa: Pontón mitigador como solución basada en el sistema multitrófico para la salmonicultura de Aysén».
+- **Manual de Space Syntax — Cerrillos**: enlace al repositorio académico existente. Aplicación del caso en construcción.
+
+Sitio previsto: https://bastianpinto-ship-it.github.io/bastian-pinto-arq/
+
+## Capturas
+
+![Los canales de Aysén](assets/atlas-aysen.png)
+![Tiempo productivo](assets/atlas-tiempo.png)
+![Imaginar la regeneración](assets/atlas-imta.png)
+
+## Desarrollo local
+
+La portada es HTML/CSS sin dependencias de ejecución. Servir la raíz con un servidor estático, por ejemplo `python -m http.server 5180 --bind 127.0.0.1`. Abrir http://127.0.0.1:5180/.
+
+La aplicación React está compilada en atlas/. Código y preparación pública reproducible en atlas-src/; consultar su README. El sitio usa rutas relativas y navegación hash en el atlas para funcionar en GitHub Pages bajo /bastian-pinto-arq/.
+
+## Límites y privacidad
+
+La publicación fue autorizada por el autor el 7 de diciembre de 2026 para agregados geográficos a 0,01° y polígonos de Chacabuco. No incluye originales, RUT, titulares ni identificadores fuente. El redondeo no garantiza anonimato estadístico. La exportación está limitada a los agregados públicos.
+
+23.971 declaraciones de 2020 no equivalen a empresas, contaminación, emisiones ni infracciones. Cantidades industriales sin validar; CRS inferidos. Las concesiones ACS no tienen coordenadas individuales ni cruce validado con VU. Series históricas y factores IMTA pendientes de validación independiente. La lámina 05 está pendiente del pontón real. Programa y universidad exactos pendientes de confirmación.
+
+No se asigna una licencia abierta a la tesis ni a los datos de terceros. Natural Earth es dominio público; fuentes IBM Plex bajo SIL OFL, licencias conservadas en assets/licenses/ y atlas-src/docs/licenses/.
+
+## Estructura
+
+- index.html, style.css: portada editorial adaptable.
+- proyectos/chile-environmental-atlas/: caso de estudio.
+- atlas/: compilación pública auditada; nunca sustituirla por el build privado.
+- atlas-src/: código React y los únicos datasets autorizados.
+
+## English summary
+
+Research portfolio by Bastián Pinto Gallardo, connecting architecture, territorial analysis and information design. The Chile Environmental Atlas derives from a master's thesis on regenerative infrastructure and an IMTA mitigation pontoon for salmon aquaculture in Aysén, Chile. The public edition contains authorized spatial aggregates, with explicit scientific limitations and no original identifiers or source workbooks.

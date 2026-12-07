@@ -1,0 +1,244 @@
+:root {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: var(--violet);
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button,
+a,
+input,
+summary {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 4px;
+}
+.portfolio-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 13px 24px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--hair);
+  font: 12px var(--mono);
+  min-height: 58px;
+}
+.portfolio-brand {
+  text-decoration: none;
+  color: var(--ink);
+  margin-right: auto;
+  letter-spacing: 0.04em;
+}
+.plate-index {
+  display: flex;
+  gap: 5px;
+}
+.plate-index a,
+.format-controls button {
+  padding: 7px 9px;
+  text-decoration: none;
+  background: none;
+  border: 1px solid transparent;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+}
+.plate-index a[aria-current='page'],
+.format-controls button[aria-pressed='true'] {
+  border-color: var(--violet);
+  color: var(--violet);
+}
+.format-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.explorer-link {
+  white-space: nowrap;
+}
+.portfolio-main {
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 30px 28px 60px;
+}
+.sheet-wrap {
+  margin: 0 auto 64px;
+  width: 100%;
+}
+.sheet-wrap[data-format='v'] {
+  max-width: 720px;
+}
+.sheet-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper);
+  box-shadow: 0 4px 24px #1e1c240a;
+}
+.sheet-svg foreignObject {
+  overflow: hidden;
+}
+.sheet-svg foreignObject * {
+  box-sizing: border-box;
+}
+.sheet-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--hair);
+  font: 11px/1.5 var(--mono);
+  color: var(--muted);
+}
+.sheet-meta a {
+  white-space: nowrap;
+}
+.sheet-placeholder {
+  min-height: 150px;
+}
+.portfolio-note {
+  font: 12px/1.7 var(--mono);
+  color: var(--muted);
+  max-width: 1000px;
+  margin: 25px auto;
+}
+.portfolio-loading {
+  font: 16px var(--mono);
+  padding: 12vh 6vw;
+  min-height: 55vh;
+}
+.portfolio-error {
+  border-left: 3px solid var(--coral);
+  padding: 24px;
+  line-height: 1.6;
+}
+.sheet-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  font: 13px var(--mono);
+}
+.imta-controls {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.imta-controls label {
+  flex: 1;
+  min-width: 180px;
+  font: 12px var(--mono);
+  line-height: 1.7;
+}
+.imta-controls input {
+  display: block;
+  width: 100%;
+  accent-color: var(--violet);
+}
+.portfolio-help {
+  font: 11px/1.6 var(--mono);
+  color: var(--muted);
+  text-align: center;
+  margin: 20px;
+}
+.portfolio-footer {
+  border-top: 1px solid var(--hair);
+  padding: 28px;
+  font: 12px/1.7 var(--mono);
+  color: var(--muted);
+}
+@media (max-width: 899px) {
+  .portfolio-toolbar {
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    gap: 8px 14px;
+    font-size: 11px;
+  }
+  .portfolio-brand {
+    flex-basis: calc(100% - 120px);
+  }
+  .plate-index {
+    order: 3;
+    margin-right: auto;
+  }
+  .explorer-link {
+    order: 4;
+  }
+  .format-controls {
+    margin-left: auto;
+  }
+  .portfolio-main {
+    padding: 18px 10px 40px;
+  }
+  .sheet-wrap {
+    margin-bottom: 35px;
+  }
+  .sheet-meta {
+    font-size: 10px;
+  }
+  .portfolio-footer {
+    padding: 20px 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+.sheet-caveat {
+  font: 11px/1.6 var(--mono);
+  color: var(--muted);
+  margin: 12px 0 0;
+  max-width: 1200px;
+}
+
+@media (max-width: 899px) {
+  .portfolio-toolbar {
+    font-size: 16px;
+    gap: 8px 12px;
+  }
+  .plate-index {
+    gap: 3px;
+  }
+  .plate-index a {
+    padding: 7px 5px;
+  }
+  .sheet-meta,
+  .sheet-caveat,
+  .portfolio-help,
+  .portfolio-footer,
+  .imta-controls label {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .portfolio-brand {
+    font-size: 13px;
+  }
+  .format-controls button {
+    padding: 7px 6px;
+  }
+  .explorer-link {
+    font-size: 14px;
+  }
+}

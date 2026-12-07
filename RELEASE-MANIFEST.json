@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-07",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 54,
+      "sha256": "b1f234b8ff0fc47b2f4f9f027e9f4b5945724bcc5fba92b3014ec29ff9de13ba"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 884,
+      "sha256": "b4aa52b62a4a8a0ad640a4967a3a8605f14e8125519570e12431139857aa3cf6"
+    },
+    {
+      "path": "assets/atlas-aysen.png",
+      "bytes": 199096,
+      "sha256": "762a5491872f77a767b7b3dfc2d2a34b6e8abb68f09bb7eced9e0b859e7ee29e"
+    },
+    {
+      "path": "assets/atlas-escalas.png",
+      "bytes": 173279,
+      "sha256": "5e5e268bd4d9b89910750df8d8f6a398e401ee8c9b56b7a972c1429c6b3df430"
+    },
+    {
+      "path": "assets/atlas-imta.png",
+      "bytes": 100762,
+      "sha256": "b9a9e65f49ff05e3f7d237ae99d792f1f7be03891c1dad1b7597fd68500b287c"
+    },
+    {
+      "path": "assets/atlas-tiempo.png",
+      "bytes": 77123,
+      "sha256": "eb40ee59fdaf9c065a73c2325e34a9a654199dc93c31f7cfc2af16fe7ff33fdb"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "bytes": 226,
+      "sha256": "d66a17d34423085cd606a8e50eeef7838078c0c5948ca88a0fcff5c602127640"
+    },
+    {
+      "path": "assets/licenses/IBM-Plex-Mono-LICENSE.txt",
+      "bytes": 5299,
+      "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    },
+    {
+      "path": "assets/licenses/IBM-Plex-Sans-Condensed-LICENSE.txt",
+      "bytes": 5416,
+      "sha256": "251faa58c24c53a1855818116292bf449d591937cf5143fafc23e0be5e26ddc6"
+    },
+    {
+      "path": "assets/plex-light.woff2",
+      "bytes": 19840,
+      "sha256": "eb6b11d1d11df8e188bdfac04cebfa403982e410f43f97783bc3a91c526e2640"
+    },
+    {
+      "path": "assets/plex-mono.woff2",
+      "bytes": 14648,
+      "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+    },
+    {
+      "path": "assets/plex-regular.woff2",
+      "bytes": 19796,
+      "sha256": "456bf5cda9c0b1f1ead43f01b80df5ba5af7cb41d7cbc0543091537c39fb4c89"
+    },
+    {
+      "path": "assets/plex-semibold.woff2",
+      "bytes": 19816,
+      "sha256": "3d72a0923c5830358b0a8e25b258aecadbecbf542b6ee9a25f387803e37d56b9"
+    },
+    {
+      "path": "atlas-src/.env.public",
+      "bytes": 56,
+      "sha256": "fecff17d283230d2cf2feebe61de54903b2249010929a590ed76b8d008e191df"
+    },
+    {
+      "path": "atlas-src/.gitattributes",
+      "bytes": 32,
+      "sha256": "2d0b950ea635380234af0eb893f4fa4f163b303bfc5009c7d141b5310821b2b3"
+    },
+    {
+      "path": "atlas-src/.gitignore",
+      "bytes": 45,
+      "sha256": "d1ab429115dc03eb192ab3b9d0e9898dd1e8a081e3079576ad363c3310e43e65"
+    },
+    {
+      "path": "atlas-src/AGENTS.md",
+      "bytes": 397,
+      "sha256": "6d75cb827e355750c4344b4e98824b0c93469f5988722061168404dbed1bf5c1"
+    },
+    {
+      "path": "atlas-src/docs/DATA_DICTIONARY.md",
+      "bytes": 1089,
+      "sha256": "f0cc7ff6b57728b7a5b98d5c82b31451c563a5fa175834f12c80034c5811763f"
+    },
+    {
+      "path": "atlas-src/docs/licenses/IBM-Plex-Mono-LICENSE.txt",
+      "bytes": 5299,
+      "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    },
+    {
+      "path": "atlas-src/docs/licenses/IBM-Plex-Sans-Condensed-LICENSE.txt",
+      "bytes": 5416,
+      "sha256": "251faa58c24c53a1855818116292bf449d591937cf5143fafc23e0be5e26ddc6"
+    },
+    {
+      "path": "atlas-src/docs/METHODOLOGY.md",
+      "bytes": 2359,
+      "sha256": "be3595f3ac8d64f53c66ba8c9535faa44dee51c3a9bfe13c3c8a5ac687278795"
+    },
+    {
+      "path": "atlas-src/eslint.config.mjs",
+      "bytes": 466,
+      "sha256": "086fcb68c515e01fe459aeabe177e526d3cf8e72e19ac2e90ce5e66b34da01a6"
+    },
+    {
+      "path": "atlas-src/index.html",
+      "bytes": 464,
+      "sha256": "22a659765666da873929ca5a8b6e931942d716c177c5ec6d3336c5cf41647d9f"
+    },
+    {
+      "path": "atlas-src/package-lock.json",
+      "bytes": 114856,
+      "sha256": "fbd1efaa699051c992ceaf645dcde82ecc121d041a1c36b688658f5ca35dbd04"
+    },
+    {
+      "path": "atlas-src/package.json",
+      "bytes": 979,
+      "sha256": "3b32393f87f8b1b7ffc00dcea5c74dfc1c84aa861f1e497274a4675232f1f268"
+    },
+    {
+      "path": "atlas-src/public/data/context/south-america.geojson",
+      "bytes": 22692,
+      "sha256": "da764e99049daa48457218c01a8e86a4b508557cc643df3e85ca28d577ee7993"
+    },
+    {
+      "path": "atlas-src/public/data/public/authorization.json",
+      "bytes": 683,
+      "sha256": "ef5be8fa4d12a2ec0b0a1dc90f88a7a6c0562783b9c68efa67f54bb717e22d22"
+    },
+    {
+      "path": "atlas-src/public/data/public/explorer.json",
+      "bytes": 972982,
+      "sha256": "98101826aaea33ec99839679e55f81530f8076eda5e5be3478f1685ef0877360"
+    },
+    {
+      "path": "atlas-src/public/data/public/laminas.json",
+      "bytes": 57634,
+      "sha256": "a701815c112ca1c21c4c2ddefaacb5542d46cd36d1fc396a8bfaa8ba62576e62"
+    },
+    {
+      "path": "atlas-src/public/favicon.svg",
+      "bytes": 248,
+      "sha256": "c2066303e8366bc479b8f87db1069dcbd856f750b4fdf7c93f958bc72100c903"
+    },
+    {
+      "path": "atlas-src/README.md",
+      "bytes": 1016,
+      "sha256": "1a1b83db4fbadeea8fa9bef832d2c02a04c73b44b2dce171077995621d8525d6"
+    },
+    {
+      "path": "atlas-src/scripts/public-build.mjs",
+      "bytes": 2281,
+      "sha256": "def06d7a9f622768f228ba97151ecd6a7ce3542c493bdd2d5962619acd25ae32"
+    },
+    {
+      "path": "atlas-src/src/App.tsx",
+      "bytes": 5501,
+      "sha256": "bca051b24bc085f54b66665d6d61ce50c052065f988f94708577ac3cd0f7036d"
+    },
+    {
+      "path": "atlas-src/src/domain.ts",
+      "bytes": 5762,
+      "sha256": "b2c8c924ccae85f071f3aa786f1ee52e71d58bb9074fffb637eab3c99e9ed964"
+    },
+    {
+      "path": "atlas-src/src/explorer/AtlasMap.tsx",
+      "bytes": 12061,
+      "sha256": "c5d187d97ada268c19aab98d0bfd4bb0325fe22ea2e1be1d3ead4c329e700f91"
+    },
+    {
+      "path": "atlas-src/src/explorer/Chart.tsx",
+      "bytes": 2180,
+      "sha256": "1a420091180289795b7de99d7ddbecc7d0e2ca3c52b060eacc1f6f1788cf1313"
+    },
+    {
+      "path": "atlas-src/src/explorer/explorer.css",
+      "bytes": 19166,
+      "sha256": "3e0b9bd890c3daf1cd56cbc599c041e9ec8078635a019caaf3a8ea4434661b6e"
+    },
+    {
+      "path": "atlas-src/src/explorer/Explorer.tsx",
+      "bytes": 21158,
+      "sha256": "1ce482df36c052bdeaa4b5a5382122e1b57541c9cf3e765b4d819af480be3a08"
+    },
+    {
+      "path": "atlas-src/src/explorer/Panels.tsx",
+      "bytes": 15217,
+      "sha256": "49e461e0cc2354a4aaf3ed4979c03e6e9a1cbbbdec1458a4dc10a5c4288c97aa"
+    },
+    {
+      "path": "atlas-src/src/explorer/publicData.ts",
+      "bytes": 3256,
+      "sha256": "ea48c2f0a3533bd764d840b98813a33a1761d84649a856c1fb2f2dba84a40506"
+    },
+    {
+      "path": "atlas-src/src/explorer/PublicExplorer.tsx",
+      "bytes": 18484,
+      "sha256": "98956ca4ec0b299eb6e1ef4eadeeb244c681bc767cb2faf99ea712eeb8f0ea96"
+    },
+    {
+      "path": "atlas-src/src/explorer/Scenes.tsx",
+      "bytes": 17644,
+      "sha256": "b698cccc5c7a10e2cbb62af04f25965023ac28349429b40e1a536b18915f13db"
+    },
+    {
+      "path": "atlas-src/src/laminas/data.ts",
+      "bytes": 1659,
+      "sha256": "d09e6e1afd153c9fe43d9af8d8d9b085dcd6a0801d131a12dd7687580333d428"
+    },
+    {
+      "path": "atlas-src/src/laminas/geo.ts",
+      "bytes": 828,
+      "sha256": "ffc7130858b51c14b47c0c8ec762ee0effc7fa2429a806f4c5709f996c5cf582"
+    },
+    {
+      "path": "atlas-src/src/laminas/L00Indice.tsx",
+      "bytes": 21899,
+      "sha256": "28206c91af9f7a79336b0897cb0795c36345e0400ccf45d3939a6992d3871a28"
+    },
+    {
+      "path": "atlas-src/src/laminas/L01Escalas.tsx",
+      "bytes": 27503,
+      "sha256": "1e9833c22d1f4dc244e6cebd5dbed03780618a9b59de6f90483258bacbb00329"
+    },
+    {
+      "path": "atlas-src/src/laminas/L02Chile.tsx",
+      "bytes": 24500,
+      "sha256": "67ed279cf393b1ae0366ffefe6385ec42794b3756f7c551d4ee7c0a6dd7b50f6"
+    },
+    {
+      "path": "atlas-src/src/laminas/L03Aysen.tsx",
+      "bytes": 26057,
+      "sha256": "d200d0166df17b1ab95bae12f62e0c7c8b09c657834cfce2ec0505a4ebdfe4da"
+    },
+    {
+      "path": "atlas-src/src/laminas/L04Tiempo.tsx",
+      "bytes": 20278,
+      "sha256": "d28e994896d46cce049393fbdaed4b9d3c8083c8ee23f85e152d92ec38a07fc2"
+    },
+    {
+      "path": "atlas-src/src/laminas/L05Imta.tsx",
+      "bytes": 28524,
+      "sha256": "a8c94a4994294f991cb2b8dd378a3bf03e46a8c95b8b862aca03a1c28d4fd61a"
+    },
+    {
+      "path": "atlas-src/src/laminas/Lamina.tsx",
+      "bytes": 4048,
+      "sha256": "581a5551525782497d4a0dfad965521d6d3d4df7a39e24687a12314be25da4a9"
+    },
+    {
+      "path": "atlas-src/src/laminas/marks.tsx",
+      "bytes": 640,
+      "sha256": "44a82c9cc4562c9c0d593c7c90f86e2f89a60eb77ec046091d53e243953ac7c4"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/h00.ts",
+      "bytes": 3755,
+      "sha256": "4701e93d8e8943978b5fd7c00044a10184c705ba2ed0752d40f9ea3331288c94"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/h01.ts",
+      "bytes": 10265,
+      "sha256": "f23d38c433946fa689e60b9062125de04f7e209acfa52bad86a055519e5a5980"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/h02.ts",
+      "bytes": 5145,
+      "sha256": "ce566e39e510d3af002c5ef58e77493b2e1d83530ced0a2df2a1f7850fbd30d0"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/h03.ts",
+      "bytes": 5407,
+      "sha256": "6b1429043597bdf81f410c39236f5ca989e2592972f79de952765695c7d68cd0"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/h04.ts",
+      "bytes": 3224,
+      "sha256": "cb26b2722022bf6ad36b847a7ec0544ae69d2f1a35fcd397756b20e4087db791"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/h05.ts",
+      "bytes": 5692,
+      "sha256": "63c59a19a9ae5be3a9ca569e22b1e084a59c9472f0ec564e104e21832ec40ec2"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/v00.ts",
+      "bytes": 1085,
+      "sha256": "2366bc31eb4b9ba5e3db7e7e187979864a899490d561fec25e43a7acc0a5a2fe"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/v01.ts",
+      "bytes": 8549,
+      "sha256": "14b8d1165a40da8106319a5d2f6bc3dcf3548a107c930361db5d546bf0f3a347"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/v02.ts",
+      "bytes": 2878,
+      "sha256": "4d0a6cca0c419c41a27289043641073d23754e701df7d0c514d83c0997e95d9e"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/v03.ts",
+      "bytes": 4857,
+      "sha256": "64fcb917bdc59efd6123be4e4a36c6ade8907dc66c6f04547491259572c2ef4b"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/v04.ts",
+      "bytes": 2066,
+      "sha256": "9d24ead6513cdee31e76ecfe197fe7675db19026d51421bfc261a4153f8a5bc5"
+    },
+    {
+      "path": "atlas-src/src/laminas/reference/v05.ts",
+      "bytes": 4476,
+      "sha256": "df134ec407ceae85430219617a62d781656d68827ac27476c6d6f11a7b97eeb8"
+    },
+    {
+      "path": "atlas-src/src/laminas/ReferenceLogic.ts",
+      "bytes": 2389,
+      "sha256": "58e885558e91c9420c117011b342982fe2f01e21680fbacee964e8f85164b91c"
+    },
+    {
+      "path": "atlas-src/src/laminas/routing.ts",
+      "bytes": 824,
+      "sha256": "96783e44426df0ffa3687c75b8f8c01dce7f3b79f205fb7c2e049319fd3f6940"
+    },
+    {
+      "path": "atlas-src/src/laminas/Sheet.tsx",
+      "bytes": 2227,
+      "sha256": "d7790618285cec67eb728712db73ce018007aaa7c1b2f7a2d2b0c722f6bf7760"
+    },
+    {
+      "path": "atlas-src/src/laminas/useFormat.ts",
+      "bytes": 1759,
+      "sha256": "29602dedcb8ab26ecaf5349171b177dca8f18d146aae53ff3f67870d5e8907e1"
+    },
+    {
+      "path": "atlas-src/src/main.tsx",
+      "bytes": 554,
+      "sha256": "8ecaffb22ac39e6e1634e1dcbacf7a0cb81938b822f06e35961f5ef7942dac20"
+    },
+    {
+      "path": "atlas-src/src/styles/portfolio.css",
+      "bytes": 4153,
+      "sha256": "273eebd54b1eab790caf0bdd36025ce66ba73ffbe6ed3ba4d37af03069ba18c3"
+    },
+    {
+      "path": "atlas-src/src/styles/tokens.css",
+      "bytes": 282,
+      "sha256": "15c21c59945bdf7407dd6a5c67fc148e442885323b20fbe563eb5ab67a44709d"
+    },
+    {
+      "path": "atlas-src/tests/public-data.test.ts",
+      "bytes": 1956,
+      "sha256": "137f2170b068c34bf0a73c963410771ad8d4d9c2d9ccea0fc75f24bfbc595928"
+    },
+    {
+      "path": "atlas-src/tests/routing.test.ts",
+      "bytes": 788,
+      "sha256": "4c38bb21e372031f3d1d12cdee365cecf6dd42f7e4509513652d693018e3dc89"
+    },
+    {
+      "path": "atlas-src/tsconfig.json",
+      "bytes": 521,
+      "sha256": "7395d799105d9c91f73fbbcb36958eb80b4f3aaceb302d4974a47c887e6f7b17"
+    },
+    {
+      "path": "atlas-src/vite.config.ts",
+      "bytes": 135,
+      "sha256": "0d03fd70a8179bc1cafc732bcf352be4ed602b6f2163a82e1a0854077c52db95"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+      "bytes": 14648,
+      "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-400-normal-VQZwGNOI.woff",
+      "bytes": 13116,
+      "sha256": "57650dc92f3665d38e6090ee3bd94d083add53a2e8f54eb7d7c89bad63b2c578"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2",
+      "bytes": 14904,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff",
+      "bytes": 13128,
+      "sha256": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-300-normal-BLjSO-yV.woff",
+      "bytes": 18700,
+      "sha256": "eb0ceffeaa2d64d4e0d21915c23aad5a5916112dc984f7b93242da227cf55dcc"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-300-normal-BnO3SKiR.woff2",
+      "bytes": 19840,
+      "sha256": "eb6b11d1d11df8e188bdfac04cebfa403982e410f43f97783bc3a91c526e2640"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-400-normal-5i361Byk.woff",
+      "bytes": 18352,
+      "sha256": "ab0391dbdc4d31187f2f0426d3cedcde13751c59f5e04e347714bd8b263f85e8"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-400-normal-DKyD6XsY.woff2",
+      "bytes": 19796,
+      "sha256": "456bf5cda9c0b1f1ead43f01b80df5ba5af7cb41d7cbc0543091537c39fb4c89"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-600-normal-6XnkKYvF.woff",
+      "bytes": 18756,
+      "sha256": "838c474e5ec4c87f9eb943d0143037d02d96a6ca3510f5202a8b687a39e174a9"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-600-normal-CRd5VyFf.woff2",
+      "bytes": 19816,
+      "sha256": "3d72a0923c5830358b0a8e25b258aecadbecbf542b6ee9a25f387803e37d56b9"
+    },
+    {
+      "path": "atlas/assets/index-DQJ05a0-.js",
+      "bytes": 343652,
+      "sha256": "d2234ed07927df066de6fb369f931624f397dd109bbf557876407e4ebe9b00e1"
+    },
+    {
+      "path": "atlas/assets/index-xZGBClVO.css",
+      "bytes": 4739,
+      "sha256": "bd45d271af99784a39e0fde3ae43897ca6030e15c4a582140e86b9efa649766d"
+    },
+    {
+      "path": "atlas/assets/maplibre-gl-worker-B7DgJ1_R.js",
+      "bytes": 523961,
+      "sha256": "0c070f338ed3dbc0fc6ab9e56f7cd88f2d0a0269b3c5f654fc9f89b1ff48dd61"
+    },
+    {
+      "path": "atlas/assets/PublicExplorer-4BnCNONB.js",
+      "bytes": 1732084,
+      "sha256": "401fbf8b797de9eb4e3e8f95412363b67a76708d8af162eb73f0e53f5d091bc5"
+    },
+    {
+      "path": "atlas/assets/PublicExplorer-B1XY88AZ.css",
+      "bytes": 86784,
+      "sha256": "51a39e9cae98d27bd0a165800fb7de8db7769789c595b7dd19da95471d7e8885"
+    },
+    {
+      "path": "atlas/data/context/south-america.geojson",
+      "bytes": 22692,
+      "sha256": "da764e99049daa48457218c01a8e86a4b508557cc643df3e85ca28d577ee7993"
+    },
+    {
+      "path": "atlas/data/public/authorization.json",
+      "bytes": 683,
+      "sha256": "ef5be8fa4d12a2ec0b0a1dc90f88a7a6c0562783b9c68efa67f54bb717e22d22"
+    },
+    {
+      "path": "atlas/data/public/explorer.json",
+      "bytes": 972982,
+      "sha256": "98101826aaea33ec99839679e55f81530f8076eda5e5be3478f1685ef0877360"
+    },
+    {
+      "path": "atlas/data/public/laminas.json",
+      "bytes": 57634,
+      "sha256": "a701815c112ca1c21c4c2ddefaacb5542d46cd36d1fc396a8bfaa8ba62576e62"
+    },
+    {
+      "path": "atlas/favicon.svg",
+      "bytes": 248,
+      "sha256": "c2066303e8366bc479b8f87db1069dcbd856f750b4fdf7c93f958bc72100c903"
+    },
+    {
+      "path": "atlas/index.html",
+      "bytes": 566,
+      "sha256": "43cb82231feaec01cac3eddc6376083f0e7d9d0a4cd0d7221ec2f333d1914d27"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5755,
+      "sha256": "94058a97e72f0995511c9ed2313383cddc871fbd26cdd2fbba74c376b30aaefd"
+    },
+    {
+      "path": "proyectos/chile-environmental-atlas/index.html",
+      "bytes": 4808,
+      "sha256": "43821ac335e643abc4768e20a2197c486887c33f12f1dc23aebdad65c39a7248"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2900,
+      "sha256": "59e6341fe6b9e9ec16ddc66b8400f23f5ea1cfba9bae8ceb798f7688f8e3386b"
+    },
+    {
+      "path": "style.css",
+      "bytes": 7454,
+      "sha256": "06804bb4bdd88e003e8c99bf23a2bce00adf2edf50b239df0c89a78f24f0979a"
+    }
+  ],
+  "approval": "Agregados a 0,01 grados y polígonos de Chacabuco autorizados por el autor; sin originales ni identificadores"
+}
