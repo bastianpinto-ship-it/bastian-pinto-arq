@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,8 +13,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 884,
-      "sha256": "b4aa52b62a4a8a0ad640a4967a3a8605f14e8125519570e12431139857aa3cf6"
+      "bytes": 1316,
+      "sha256": "1c219c6e9cd1804d8dfd82907998f57838658ddb4b5b975d44bb35ec2237149a"
     },
     {
       "path": "assets/atlas-aysen.png",
@@ -70,6 +70,111 @@
       "path": "assets/plex-semibold.woff2",
       "bytes": 19816,
       "sha256": "3d72a0923c5830358b0a8e25b258aecadbecbf542b6ee9a25f387803e37d56b9"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+      "bytes": 14648,
+      "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-400-normal-VQZwGNOI.woff",
+      "bytes": 13116,
+      "sha256": "57650dc92f3665d38e6090ee3bd94d083add53a2e8f54eb7d7c89bad63b2c578"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2",
+      "bytes": 14904,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff",
+      "bytes": 13128,
+      "sha256": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-300-normal-BLjSO-yV.woff",
+      "bytes": 18700,
+      "sha256": "eb0ceffeaa2d64d4e0d21915c23aad5a5916112dc984f7b93242da227cf55dcc"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-300-normal-BnO3SKiR.woff2",
+      "bytes": 19840,
+      "sha256": "eb6b11d1d11df8e188bdfac04cebfa403982e410f43f97783bc3a91c526e2640"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-400-normal-5i361Byk.woff",
+      "bytes": 18352,
+      "sha256": "ab0391dbdc4d31187f2f0426d3cedcde13751c59f5e04e347714bd8b263f85e8"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-400-normal-DKyD6XsY.woff2",
+      "bytes": 19796,
+      "sha256": "456bf5cda9c0b1f1ead43f01b80df5ba5af7cb41d7cbc0543091537c39fb4c89"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-600-normal-6XnkKYvF.woff",
+      "bytes": 18756,
+      "sha256": "838c474e5ec4c87f9eb943d0143037d02d96a6ca3510f5202a8b687a39e174a9"
+    },
+    {
+      "path": "atlas/assets/ibm-plex-sans-condensed-latin-600-normal-CRd5VyFf.woff2",
+      "bytes": 19816,
+      "sha256": "3d72a0923c5830358b0a8e25b258aecadbecbf542b6ee9a25f387803e37d56b9"
+    },
+    {
+      "path": "atlas/assets/index-DQJ05a0-.js",
+      "bytes": 343652,
+      "sha256": "d2234ed07927df066de6fb369f931624f397dd109bbf557876407e4ebe9b00e1"
+    },
+    {
+      "path": "atlas/assets/index-xZGBClVO.css",
+      "bytes": 4739,
+      "sha256": "bd45d271af99784a39e0fde3ae43897ca6030e15c4a582140e86b9efa649766d"
+    },
+    {
+      "path": "atlas/assets/maplibre-gl-worker-B7DgJ1_R.js",
+      "bytes": 523961,
+      "sha256": "0c070f338ed3dbc0fc6ab9e56f7cd88f2d0a0269b3c5f654fc9f89b1ff48dd61"
+    },
+    {
+      "path": "atlas/assets/PublicExplorer-4BnCNONB.js",
+      "bytes": 1732084,
+      "sha256": "401fbf8b797de9eb4e3e8f95412363b67a76708d8af162eb73f0e53f5d091bc5"
+    },
+    {
+      "path": "atlas/assets/PublicExplorer-B1XY88AZ.css",
+      "bytes": 86784,
+      "sha256": "51a39e9cae98d27bd0a165800fb7de8db7769789c595b7dd19da95471d7e8885"
+    },
+    {
+      "path": "atlas/data/context/south-america.geojson",
+      "bytes": 22692,
+      "sha256": "da764e99049daa48457218c01a8e86a4b508557cc643df3e85ca28d577ee7993"
+    },
+    {
+      "path": "atlas/data/public/authorization.json",
+      "bytes": 683,
+      "sha256": "ef5be8fa4d12a2ec0b0a1dc90f88a7a6c0562783b9c68efa67f54bb717e22d22"
+    },
+    {
+      "path": "atlas/data/public/explorer.json",
+      "bytes": 972982,
+      "sha256": "98101826aaea33ec99839679e55f81530f8076eda5e5be3478f1685ef0877360"
+    },
+    {
+      "path": "atlas/data/public/laminas.json",
+      "bytes": 57634,
+      "sha256": "a701815c112ca1c21c4c2ddefaacb5542d46cd36d1fc396a8bfaa8ba62576e62"
+    },
+    {
+      "path": "atlas/favicon.svg",
+      "bytes": 248,
+      "sha256": "c2066303e8366bc479b8f87db1069dcbd856f750b4fdf7c93f958bc72100c903"
+    },
+    {
+      "path": "atlas/index.html",
+      "bytes": 566,
+      "sha256": "43cb82231feaec01cac3eddc6376083f0e7d9d0a4cd0d7221ec2f333d1914d27"
     },
     {
       "path": "atlas-src/.env.public",
@@ -382,114 +487,79 @@
       "sha256": "0d03fd70a8179bc1cafc732bcf352be4ed602b6f2163a82e1a0854077c52db95"
     },
     {
-      "path": "atlas/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
-      "bytes": 14648,
-      "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-mono-latin-400-normal-VQZwGNOI.woff",
-      "bytes": 13116,
-      "sha256": "57650dc92f3665d38e6090ee3bd94d083add53a2e8f54eb7d7c89bad63b2c578"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2",
-      "bytes": 14904,
-      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff",
-      "bytes": 13128,
-      "sha256": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-sans-condensed-latin-300-normal-BLjSO-yV.woff",
-      "bytes": 18700,
-      "sha256": "eb0ceffeaa2d64d4e0d21915c23aad5a5916112dc984f7b93242da227cf55dcc"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-sans-condensed-latin-300-normal-BnO3SKiR.woff2",
-      "bytes": 19840,
-      "sha256": "eb6b11d1d11df8e188bdfac04cebfa403982e410f43f97783bc3a91c526e2640"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-sans-condensed-latin-400-normal-5i361Byk.woff",
-      "bytes": 18352,
-      "sha256": "ab0391dbdc4d31187f2f0426d3cedcde13751c59f5e04e347714bd8b263f85e8"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-sans-condensed-latin-400-normal-DKyD6XsY.woff2",
-      "bytes": 19796,
-      "sha256": "456bf5cda9c0b1f1ead43f01b80df5ba5af7cb41d7cbc0543091537c39fb4c89"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-sans-condensed-latin-600-normal-6XnkKYvF.woff",
-      "bytes": 18756,
-      "sha256": "838c474e5ec4c87f9eb943d0143037d02d96a6ca3510f5202a8b687a39e174a9"
-    },
-    {
-      "path": "atlas/assets/ibm-plex-sans-condensed-latin-600-normal-CRd5VyFf.woff2",
-      "bytes": 19816,
-      "sha256": "3d72a0923c5830358b0a8e25b258aecadbecbf542b6ee9a25f387803e37d56b9"
-    },
-    {
-      "path": "atlas/assets/index-DQJ05a0-.js",
-      "bytes": 343652,
-      "sha256": "d2234ed07927df066de6fb369f931624f397dd109bbf557876407e4ebe9b00e1"
-    },
-    {
-      "path": "atlas/assets/index-xZGBClVO.css",
-      "bytes": 4739,
-      "sha256": "bd45d271af99784a39e0fde3ae43897ca6030e15c4a582140e86b9efa649766d"
-    },
-    {
-      "path": "atlas/assets/maplibre-gl-worker-B7DgJ1_R.js",
-      "bytes": 523961,
-      "sha256": "0c070f338ed3dbc0fc6ab9e56f7cd88f2d0a0269b3c5f654fc9f89b1ff48dd61"
-    },
-    {
-      "path": "atlas/assets/PublicExplorer-4BnCNONB.js",
-      "bytes": 1732084,
-      "sha256": "401fbf8b797de9eb4e3e8f95412363b67a76708d8af162eb73f0e53f5d091bc5"
-    },
-    {
-      "path": "atlas/assets/PublicExplorer-B1XY88AZ.css",
-      "bytes": 86784,
-      "sha256": "51a39e9cae98d27bd0a165800fb7de8db7769789c595b7dd19da95471d7e8885"
-    },
-    {
-      "path": "atlas/data/context/south-america.geojson",
-      "bytes": 22692,
-      "sha256": "da764e99049daa48457218c01a8e86a4b508557cc643df3e85ca28d577ee7993"
-    },
-    {
-      "path": "atlas/data/public/authorization.json",
-      "bytes": 683,
-      "sha256": "ef5be8fa4d12a2ec0b0a1dc90f88a7a6c0562783b9c68efa67f54bb717e22d22"
-    },
-    {
-      "path": "atlas/data/public/explorer.json",
-      "bytes": 972982,
-      "sha256": "98101826aaea33ec99839679e55f81530f8076eda5e5be3478f1685ef0877360"
-    },
-    {
-      "path": "atlas/data/public/laminas.json",
-      "bytes": 57634,
-      "sha256": "a701815c112ca1c21c4c2ddefaacb5542d46cd36d1fc396a8bfaa8ba62576e62"
-    },
-    {
-      "path": "atlas/favicon.svg",
-      "bytes": 248,
-      "sha256": "c2066303e8366bc479b8f87db1069dcbd856f750b4fdf7c93f958bc72100c903"
-    },
-    {
-      "path": "atlas/index.html",
-      "bytes": 566,
-      "sha256": "43cb82231feaec01cac3eddc6376083f0e7d9d0a4cd0d7221ec2f333d1914d27"
-    },
-    {
       "path": "index.html",
-      "bytes": 5755,
-      "sha256": "94058a97e72f0995511c9ed2313383cddc871fbd26cdd2fbba74c376b30aaefd"
+      "bytes": 6721,
+      "sha256": "c85c0212c61497da20d1a83fea3ea1915c12ba478e8ddc02fb5b97c1148cbeb4"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/cerrillos.css",
+      "bytes": 616,
+      "sha256": "e9a5e1949240ee2412cd903d11d3faee7df26c04ce35cf751aad06b034c7905c"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/en.html",
+      "bytes": 5355,
+      "sha256": "f9d3906c0023a93447c32d7d0be29b72e1b92e5608f6f9388ae95c579b61b9f5"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/index.html",
+      "bytes": 5542,
+      "sha256": "04a8c07656e84e290ab0dadf5556c86d428fd722940ccb61c5b76a629b58b2a2"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/en/cerrillos_laminas_en.pdf",
+      "bytes": 3158224,
+      "sha256": "ea87224bd868bdfcf27be3edee32c76bb7fa7fc388795c47d595ac694ce7405c"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/en/lamina_01_integracion.png",
+      "bytes": 1965624,
+      "sha256": "67106ef87bae5903c895005c1245274acd0050a413621d79a141e9b185a6bd8b"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/en/lamina_02_red_destacada.png",
+      "bytes": 1718440,
+      "sha256": "068d2a1f0808a9e51fc39e47b0235c359ccd599b995c48755fb8b16265bbc193"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/en/lamina_03_paraderos_linea_base.png",
+      "bytes": 1966790,
+      "sha256": "adba3076ad3ab73a05b9a7742ec08ee20ab23967a801664e29e49a541c0afc05"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/en/lamina_04_excepciones_borde.png",
+      "bytes": 1789394,
+      "sha256": "b55bac675423671ca8f8358e4183bb009fb362ec46f983ec68b874d15e89f76e"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/es/cerrillos_laminas_es.pdf",
+      "bytes": 3166161,
+      "sha256": "67aa1458a599538c21ab49015b4c4671f9a4f3f04ce4a85375053762f7918872"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/es/lamina_01_integracion.png",
+      "bytes": 1962112,
+      "sha256": "2be1faca18099d0658f26f471e24dd7a8c54a11fdfd89967d2e1f327a4693a08"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/es/lamina_02_red_destacada.png",
+      "bytes": 1720089,
+      "sha256": "1a2f7cb5cc44fb0b8bfb06ba6728611051831a2906b27f4c9164e9e0c5b41f98"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/es/lamina_03_paraderos_linea_base.png",
+      "bytes": 1972682,
+      "sha256": "0828103448f13f96f57336e6c1c546e574cafbd3ea9c66d8ca7d1f21718229d0"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/laminas/es/lamina_04_excepciones_borde.png",
+      "bytes": 1794614,
+      "sha256": "833b59249e52e77eaba5cfd3f47e867d4dc42e587b809e108e3fdb3a33239eff"
+    },
+    {
+      "path": "proyectos/cerrillos-space-syntax/README.md",
+      "bytes": 1709,
+      "sha256": "c1c7a424967a9340b8bd848d3206e88576d9ff5809635f320fcf9417dc350467"
     },
     {
       "path": "proyectos/chile-environmental-atlas/index.html",
@@ -498,8 +568,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2900,
-      "sha256": "59e6341fe6b9e9ec16ddc66b8400f23f5ea1cfba9bae8ceb798f7688f8e3386b"
+      "bytes": 3468,
+      "sha256": "40d59c53f51a9d5722fd4bde4e361e93496c38d1a9ad1fba645864114a735801"
     },
     {
       "path": "style.css",
@@ -507,5 +577,5 @@
       "sha256": "06804bb4bdd88e003e8c99bf23a2bce00adf2edf50b239df0c89a78f24f0979a"
     }
   ],
-  "approval": "Agregados a 0,01 grados y polígonos de Chacabuco autorizados por el autor; sin originales ni identificadores"
+  "approval": "Atlas agregado autorizado 2026-12-07; láminas finales de Cerrillos autorizadas 2026-12-08. Sin originales ni archivos de trabajo."
 }

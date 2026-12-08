@@ -3,9 +3,10 @@
 Portafolio de **Bastián Pinto Gallardo**: arquitectura, investigación territorial y visualización de datos.
 
 - **Chile Environmental Atlas**: atlas interactivo con seis láminas, mapas, filtros, series e hipótesis IMTA, derivado de la tesis «Infraestructura regenerativa: Pontón mitigador como solución basada en el sistema multitrófico para la salmonicultura de Aysén».
+- **Cerrillos · Space Syntax**: [cuatro láminas de investigación urbana](proyectos/cerrillos-space-syntax/), en español e inglés, con PNG y PDF descargables.
 - **Manual de Space Syntax — Cerrillos**: enlace al repositorio académico existente. Aplicación del caso en construcción.
 
-Sitio previsto: https://bastianpinto-ship-it.github.io/bastian-pinto-arq/
+Sitio: https://bastianpinto-ship-it.github.io/bastian-pinto-arq/
 
 ## Capturas
 
@@ -37,3 +38,7 @@ No se asigna una licencia abierta a la tesis ni a los datos de terceros. Natural
 ## English summary
 
 Research portfolio by Bastián Pinto Gallardo, connecting architecture, territorial analysis and information design. The Chile Environmental Atlas derives from a master's thesis on regenerative infrastructure and an IMTA mitigation pontoon for salmon aquaculture in Aysén, Chile. The public edition contains authorized spatial aggregates, with explicit scientific limitations and no original identifiers or source workbooks.
+
+## Cerrillos · láminas v3
+
+Publicación de los ocho PNG y dos PDF finales autorizada por el autor el 8 de diciembre de 2026. Datos GIS, originales y archivos de trabajo privados excluidos. Investigación preliminar con efecto borde; atribución de cuatro avenidas del ranking pendiente de revisión. [Alcance y descargas](proyectos/cerrillos-space-syntax/README.md).
