@@ -2,6 +2,10 @@
 
 Portafolio de **Bastián Pinto Gallardo**: arquitectura, investigación territorial y visualización de datos.
 
+[![Mar concesionado · Maqueta 02](proyectos/mar-concesionado/portada.jpg)](proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf)
+
+**[Mar concesionado · Abrir libro en PDF](proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf)** · Los Lagos, Aysén y Magallanes · 33 páginas · Santiago, 2026.
+
 [![Síntesis del atlas de la salmonicultura](proyectos/atlas-salmonicultura/img/sintesis.jpg)](proyectos/atlas-salmonicultura/)
 
 - **[Atlas de la salmonicultura en Chile](proyectos/atlas-salmonicultura/)** · 18 láminas, modelo Rhino, fuentes y código Python.
