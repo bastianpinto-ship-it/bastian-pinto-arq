@@ -17,11 +17,11 @@ Sitio: https://bastianpinto-ship-it.github.io/bastian-pinto-arq/
 
 ## [Investigación escrita](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/) · EN DESARROLLO
 
-- [La desigualdad suspendida en el aire](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#desigualdad) · Espacio público · Santiago · **EN DESARROLLO**
-- [Santiago traducido](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#lastarria) · Historia urbana · Lastarria · **EN DESARROLLO**
-- [Villa Frei para armar](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#villa-frei) · Vivienda colectiva · CORVI · **EN DESARROLLO**
-- [¿Dónde termina la red peatonal?](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#campus) · Space Syntax · Estación Central · **EN DESARROLLO**
-- [Pontón mitigador en Aysén](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#ponton) · Arquitectura acuícola · IMTA · **EN DESARROLLO**
+- [La desigualdad suspendida en el aire](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/desigualdad.html) · Espacio público · Santiago · **EN DESARROLLO**
+- [Santiago traducido](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/lastarria.html) · Historia urbana · Lastarria · **EN DESARROLLO**
+- [Villa Frei para armar](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/villa-frei.html) · Vivienda colectiva · CORVI · **EN DESARROLLO**
+- [Del mapa a la fachada](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/campus.html) · Space Syntax · Estación Central · **EN DESARROLLO**
+- [Entre la pasarela y el cultivo](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/ponton.html) · Arquitectura acuícola · IMTA · **EN DESARROLLO**
 
 ## Capturas
 
