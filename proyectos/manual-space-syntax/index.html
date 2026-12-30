@@ -1,0 +1,1072 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manual de Space Syntax · Bastián Pinto Gallardo</title><meta name="description" content="Guía de análisis espacial para interpretar la integración, la elección de rutas y la conectividad."><link rel="icon" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../assets/archivo.css"><link rel="stylesheet" href="../../assets/manual.css"><link rel="stylesheet" href="../../assets/interior.css"></head><body id="inicio"><div class="rail"><a class="brand" href="../../"><i class="mark"></i>Bastián Pinto<span class="surname"> Gallardo</span></a><div class="pager" role="navigation" aria-label="Recorrer portafolio"><a href="../../proyectos/atlas-salmonicultura/" title="Atlas de la salmonicultura" aria-label="Anterior · Atlas de la salmonicultura">←<span class="desktop"> Anterior</span></a><details><summary>Índice · 07/10</summary><div class="chooser"><a href="../../proyectos/mar-concesionado/" ><span>01</span>Mar concesionado</a><a href="../../proyectos/chile-environmental-atlas/" ><span>02</span>Chile Environmental Atlas</a><a href="../../investigacion/textos/campus.html" ><span>03</span>Del mapa a la fachada</a><a href="../../proyectos/cerrillos-space-syntax/" ><span>04</span>Cerrillos · Space Syntax</a><a href="../../investigacion/textos/ponton.html" ><span>05</span>Entre la pasarela y el cultivo</a><a href="../../proyectos/atlas-salmonicultura/" ><span>06</span>Atlas de la salmonicultura</a><a href="#inicio" aria-current="page"><span>07</span>Manual de Space Syntax</a><a href="../../investigacion/textos/villa-frei.html" ><span>08</span>Villa Frei para armar</a><a href="../../investigacion/textos/desigualdad.html" ><span>09</span>La desigualdad suspendida en el aire</a><a href="../../investigacion/textos/lastarria.html" ><span>10</span>Santiago traducido</a></div></details><a href="../../investigacion/textos/villa-frei.html" title="Villa Frei para armar" aria-label="Siguiente · Villa Frei para armar"><span class="desktop">Siguiente </span>→</a></div></div><main class="work"><div class="mast"><div class="meta"><span>Manual académico</span><span class="author">Bastián Pinto Gallardo</span><span>2025</span></div><h1>Manual de Space Syntax</h1><p>Guía de análisis espacial para interpretar la integración, la elección de rutas y la conectividad.</p><div class="tools"><a href="../cerrillos-space-syntax/">Ver el caso de Cerrillos →</a><a href="https://github.com/bastianpinto-ship-it/spacesyntax-manual" target="_blank" rel="noopener">Repositorio original ↗</a></div></div><div class="chapters"><span class="label">CAPÍTULOS</span><a href="#capitulo-1">01 Introducción</a><a href="#capitulo-2">02 Métricas</a><a href="#capitulo-3">03 Interpretación</a><a href="#capitulo-4">04 Aplicaciones</a></div><div class="manual"><details id="capitulo-1" open><summary>01　Introducción y bases conceptuales</summary><div class="content-area">
+
+    
+    <section data-section="presentacion" id="presentacion">
+      <div class="chapter-intro reveal">
+        <span class="chapter-number">1.1 — Presentación general</span>
+        <h2>¿Qué es Space Syntax?</h2>
+        <p class="lead">Un enfoque teórico y metodológico para estudiar cómo la configuración del espacio construido influye en el comportamiento social y urbano.</p>
+      </div>
+
+      <p class="reveal">Space Syntax es un enfoque orientado a estudiar la relación entre <strong>configuración espacial</strong> y vida social en edificios, barrios y ciudades. Su relevancia en arquitectura y urbanismo reside en que permite describir, comparar e interpretar cómo la forma del espacio influye en accesibilidad, movimiento, centralidad, copresencia y uso.</p>
+
+      <p class="reveal">En lugar de analizar calles o recintos como objetos aislados, Space Syntax los entiende como partes de un <strong>sistema relacional</strong>: la posición de cada elemento dentro de la totalidad modifica su comportamiento espacial.</p>
+
+      <div class="callout note reveal">
+        <span class="callout-icon">Idea central</span>
+        <p>La forma de la red urbana no es neutra. Algunas configuraciones facilitan el movimiento y la accesibilidad, mientras otras producen profundidad y segregación relativa. La estructura espacial de una ciudad organiza oportunidades diferenciales de encuentro, paso y localización de actividades.</p>
+      </div>
+
+      
+      <figure class="diagram-container reveal">
+        <svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;">
+          
+          <defs>
+            <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6 Z" fill="#4a7cb8"/>
+            </marker>
+          </defs>
+          
+          <line x1="100" y1="100" x2="220" y2="60"  stroke="#c8bfb0" stroke-width="1.5"/>
+          <line x1="100" y1="100" x2="220" y2="140" stroke="#c8bfb0" stroke-width="1.5"/>
+          <line x1="220" y1="60"  x2="340" y2="100" stroke="#c8bfb0" stroke-width="1.5"/>
+          <line x1="220" y1="140" x2="340" y2="100" stroke="#4a7cb8" stroke-width="2.5"/>
+          <line x1="340" y1="100" x2="460" y2="60"  stroke="#c8bfb0" stroke-width="1.5"/>
+          <line x1="340" y1="100" x2="460" y2="140" stroke="#c8bfb0" stroke-width="1.5"/>
+          <line x1="220" y1="60"  x2="460" y2="60"  stroke="#c8bfb0" stroke-width="1" stroke-dasharray="4,3"/>
+          
+          <circle cx="100" cy="100" r="14" fill="#f5f0e8" stroke="#c8bfb0" stroke-width="1.5"/>
+          <circle cx="220" cy="60"  r="14" fill="#f5f0e8" stroke="#c8bfb0" stroke-width="1.5"/>
+          <circle cx="220" cy="140" r="14" fill="#f5f0e8" stroke="#c8bfb0" stroke-width="1.5"/>
+          
+          <circle cx="340" cy="100" r="20" fill="#c0392b" stroke="none"/>
+          <circle cx="460" cy="60"  r="14" fill="#f5f0e8" stroke="#c8bfb0" stroke-width="1.5"/>
+          <circle cx="460" cy="140" r="14" fill="#f5f0e8" stroke="#c8bfb0" stroke-width="1.5"/>
+          
+          <text x="340" y="105" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="white" font-family="monospace" font-weight="bold">INT</text>
+          <text x="340" y="132" text-anchor="middle" font-size="9" fill="#c0392b" font-family="monospace">alta integración</text>
+          <text x="100" y="125" text-anchor="middle" font-size="9" fill="#6b6459" font-family="monospace">profunda</text>
+        </svg>
+        <figcaption>Figura 1.1 — En una red espacial, el nodo rojo ocupa una posición central (alta integración) mientras los nodos grises están más segregados. La misma lógica aplica a calles dentro de una ciudad.</figcaption>
+      </figure>
+    </section>
+
+    
+    <section data-section="bases" id="bases">
+      <h3>1.2 — Bases conceptuales y desarrollo teórico</h3>
+
+      <h4>Origen del enfoque</h4>
+      <p class="reveal">El origen de Space Syntax se asocia a los trabajos de <strong>Bill Hillier y Julienne Hanson</strong>, especialmente a <em>The Social Logic of Space</em> (1984). Allí se presenta una nueva teoría del espacio como componente activo del funcionamiento social, y se desarrolla un conjunto de métodos para describir y analizar patrones espaciales en edificios y asentamientos.</p>
+
+      <p class="reveal">Hillier profundizó esta línea en <em>Space is the Machine</em> (1996/2007), donde consolidó una teoría configuracional de la arquitectura y la ciudad, extendiéndola desde el análisis arquitectónico hacia problemas urbanos más complejos: estructura de la red vial, emergencia de centralidades y relación entre configuración y movimiento.</p>
+
+      <blockquote class="reveal">
+        "Space Syntax studies how space is organized and what effects that organization produces — not just how a street looks, but what place it occupies within the general structure."
+        <cite>Hillier, B. (2007). Space is the Machine.</cite>
+      </blockquote>
+
+      <h4>La noción de configuración</h4>
+      <p class="reveal">El concepto central del enfoque es la <strong>configuración espacial</strong>: una red de relaciones donde cada parte adquiere significado por su posición relativa dentro de un conjunto. No basta observar relaciones inmediatas entre espacios; es necesario considerar cómo esas relaciones forman patrones complejos dentro del sistema completo.</p>
+
+      <div class="callout definition reveal">
+        <span class="callout-icon">Definición clave</span>
+        <p><strong>Configuración</strong> es la estructura de relaciones entre espacios, donde la posición de un elemento depende de la red completa y no solo de su vecindad más próxima. Una calle puede ser accesible localmente pero irrelevante a escala urbana, o viceversa.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="movimiento" id="movimiento">
+      <h3>1.3 — La teoría del movimiento natural</h3>
+
+      <p class="reveal">Uno de los aportes más influyentes del campo fue la formulación de la teoría del <strong>natural movement</strong> (Hillier, Penn, Hanson, Grajewski & Xu, 1993). La tesis central es que una parte importante del movimiento peatonal y vehicular en la ciudad no depende solo de atractores puntuales —como comercio o equipamientos—, sino de la configuración misma de la red.</p>
+
+      <p class="reveal">Ciertas calles concentran flujo porque la estructura espacial las privilegia como rutas probables de paso y conexión. El espacio no solo aloja funciones urbanas; también produce las condiciones para que estas se distribuyan diferencialmente.</p>
+
+      
+      <figure class="diagram-container reveal">
+        <svg viewBox="0 0 560 160" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;">
+          <defs>
+            <marker id="arr2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+              <path d="M0,0 L7,3.5 L0,7 Z" fill="#c0392b"/>
+            </marker>
+            <marker id="arr3" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+              <path d="M0,0 L7,3.5 L0,7 Z" fill="#4a7cb8"/>
+            </marker>
+          </defs>
+          
+          <rect x="20"  y="55" width="120" height="50" rx="3" fill="#1a2a4a" />
+          <rect x="200" y="55" width="140" height="50" rx="3" fill="#c0392b" />
+          <rect x="400" y="55" width="140" height="50" rx="3" fill="#1a2a4a" />
+          
+          <line x1="140" y1="80" x2="198" y2="80" stroke="#c0392b" stroke-width="2" marker-end="url(#arr2)"/>
+          <line x1="340" y1="80" x2="398" y2="80" stroke="#4a7cb8" stroke-width="2" marker-end="url(#arr3)"/>
+          
+          <text x="80"  y="77" text-anchor="middle" font-size="10" fill="white" font-family="'Source Serif 4',serif">Configuración</text>
+          <text x="80"  y="92" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.6)" font-family="'Source Serif 4',serif">de la red</text>
+          <text x="270" y="77" text-anchor="middle" font-size="10" fill="white" font-family="'Source Serif 4',serif" font-weight="bold">Movimiento</text>
+          <text x="270" y="92" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)" font-family="'Source Serif 4',serif">natural</text>
+          <text x="470" y="77" text-anchor="middle" font-size="10" fill="white" font-family="'Source Serif 4',serif">Localización</text>
+          <text x="470" y="92" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.6)" font-family="'Source Serif 4',serif">de actividades</text>
+        </svg>
+        <figcaption>Figura 1.2 — Cadena causal del movimiento natural: la configuración de la red genera flujos diferenciales, que a su vez atraen localización de usos y actividades urbanas.</figcaption>
+      </figure>
+    </section>
+
+    
+    <section data-section="representaciones" id="representaciones">
+      <h3>1.4 — Tipos de representación</h3>
+
+      <p class="reveal">Todo análisis sintáctico parte de una representación del espacio. Las métricas no se aplican directamente sobre la realidad física, sino sobre una abstracción formal del sistema espacial. La representación define qué se considera un elemento, cómo se conectan y qué tipo de relación se mide.</p>
+
+      <div class="metric-grid reveal">
+        <div class="metric-card blue">
+          <span class="metric-tag">Clásico</span>
+          <h4>Mapa Axial</h4>
+          <p class="simple-def">El menor conjunto de líneas rectas más largas que cubren el sistema de espacios accesibles.</p>
+          <p>Fue la representación fundacional del campo. Reduce la complejidad física a una red de líneas de movimiento y visión potencial. Útil para entender continuidad e intersección, pero limitado en redes irregulares.</p>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-tag">Contemporáneo</span>
+          <h4>Análisis Segmentario</h4>
+          <p class="simple-def">Divide la red en segmentos entre intersecciones, capturando la estructura fina del sistema vial.</p>
+          <p>Más preciso que el axial para análisis urbanos. Permite captar la experiencia real del desplazamiento: decisiones en cada tramo y cruce, no solo en grandes ejes. Base para NAIN y NACH.</p>
+        </div>
+
+        <div class="metric-card warm">
+          <span class="metric-tag">Angular</span>
+          <h4>Análisis Angular</h4>
+          <p class="simple-def">Considera el cambio direccional como parte del costo de desplazamiento.</p>
+          <p>Seguir recto tiene menor costo cognitivo que realizar giros pronunciados. El análisis angular calcula rutas mínimas por continuidad geométrica, acercando mejor las representaciones sintácticas a patrones observables de movilidad.</p>
+        </div>
+
+        <div class="metric-card gold">
+          <span class="metric-tag">Visibilidad</span>
+          <h4>VGA e Isovistas</h4>
+          <p class="simple-def">Análisis basados en qué puede verse desde cada punto del espacio.</p>
+          <p>El <em>Visibility Graph Analysis</em> transforma el espacio visible en una red de intervisibilidad. Especialmente útil en plazas, edificios e interiores. Menos común en análisis de redes viales, pero relevante para espacios públicos.</p>
+        </div>
+      </div>
+
+      <div class="callout warning reveal">
+        <span class="callout-icon">Atención metodológica</span>
+        <p>Leer una medida axial como si fuera angular, o interpretar un análisis local como si fuera global, conduce a errores conceptuales. Antes de interpretar un resultado, siempre se debe saber sobre qué representación fue calculado y a qué escala corresponde.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="escalas" id="escalas">
+      <h3>1.5 — Escalas de análisis</h3>
+
+      <p class="reveal">Space Syntax puede operar desde edificios y pequeñas áreas urbanas hasta ciudades completas o sistemas territoriales mayores. La lógica general se mantiene en todas las escalas: representar elementos espaciales, conectarlos según una relación definida y analizar la red resultante.</p>
+
+      
+      <table class="comparison-table reveal">
+        <thead>
+          <tr>
+            <th>Escala</th>
+            <th>Contexto típico</th>
+            <th>Representación usual</th>
+            <th>Métricas relevantes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Edificio / interior</td>
+            <td>Museos, hospitales, vivienda colectiva</td>
+            <td>Axial, VGA, isovistas</td>
+            <td>Integración, conectividad, visibilidad</td>
+          </tr>
+          <tr>
+            <td>Barrio</td>
+            <td>Análisis de accesibilidad local, comercio barrial</td>
+            <td>Segmentario (radio local)</td>
+            <td>NAIN local, NACH local, CONN</td>
+          </tr>
+          <tr>
+            <td>Ciudad / metrópolis</td>
+            <td>Centralidades, jerarquías viales, movilidad</td>
+            <td>Segmentario angular (global)</td>
+            <td>NAIN global, NACH global, choice</td>
+          </tr>
+          <tr>
+            <td>Territorio / región</td>
+            <td>Redes de ciudades, estructura regional</td>
+            <td>Axial o segmentario simplificado</td>
+            <td>Integración global, elección de ejes</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="reveal">Una métrica o representación útil en un edificio no siempre se interpreta igual en una ciudad. La elasticidad escalar es una fortaleza del método, pero también obliga a ser cuidadoso con las comparaciones.</p>
+    </section>
+
+    
+    <div class="references reveal">
+      <h3>Referencias del capítulo</h3>
+      <ol>
+        <li>Hillier, B. (2007). <em>Space is the machine</em>. Space Syntax. UCL Discovery.</li>
+        <li>Hillier, B., & Hanson, J. (1984). <em>The social logic of space</em>. Cambridge University Press.</li>
+        <li>Hillier, B., Penn, A., Hanson, J., Grajewski, T., & Xu, J. (1993). Natural movement: Or, configuration and attraction in urban pedestrian movement. <em>Environment and Planning B, 20</em>(1), 29–66.</li>
+        <li>Turner, A. (2004). <em>Depthmap 4: A researcher's handbook</em>. University College London.</li>
+        <li>van Nes, A., & Yamu, C. (2021). <em>Introduction to space syntax in urban studies</em>. Springer.</li>
+      </ol>
+    </div>
+
+    
+    </div></details><details id="capitulo-2" ><summary>02　Métricas principales</summary><div class="content-area">
+
+    <div class="chapter-intro reveal">
+      <span class="chapter-number">2.0 — Introducción</span>
+      <h2>¿Qué miden las métricas?</h2>
+      <p class="lead">Las métricas de Space Syntax traducen relaciones espaciales abstractas en valores comparables. No miden atributos físicos aislados, sino posiciones relacionales dentro de un sistema.</p>
+    </div>
+
+    <p class="reveal">Una calle no adquiere significado analítico solo por su longitud o ancho, sino por el lugar que ocupa dentro del sistema espacial completo. Por eso, dos calles físicamente parecidas pueden presentar desempeños sintácticos muy distintos según su posición estructural.</p>
+
+    <div class="callout note reveal">
+      <span class="callout-icon">Cómo leer las fichas</span>
+      <p>Cada métrica tiene una <strong>definición técnica</strong> y una <strong>explicación simple</strong>. Los campos "Alto" / "Bajo" indican cómo interpretar los valores en contexto urbano. La nota en rojo al pie marca los errores de interpretación más comunes.</p>
+    </div>
+
+    
+    <section data-section="conn" id="conn">
+      <div class="metric-full blue reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">CONN — Connectivity</span>
+            <h3>Conectividad</h3>
+            <p class="metric-simple">"¿Con cuántas calles conecta directamente esta calle?"</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → muy articulada</span>
+            <span class="badge low">Bajo → más aislada</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Definición técnica</span>
+            <p>Número de conexiones directas que tiene un elemento con otros dentro de la red espacial. En análisis axial, equivale al grado del nodo: cantidad de líneas que intersectan la línea dada. En análisis segmentario, número de segmentos directamente conectados.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Dimensión que mide</span>
+            <p><strong>Articulación local.</strong> Describe cuántas relaciones inmediatas posee un elemento, sin considerar todavía la estructura global del sistema. Es una propiedad del entorno próximo, no del sistema completo.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor alto</span>
+            <p>Zona de red densa o bien articulada. Múltiples posibilidades inmediatas de continuidad. Puede corresponder a intersecciones importantes o nodos de distribución barrial.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor bajo</span>
+            <p>Posición más terminal o aislada. Común en cul-de-sac, tramos finales o calles con menor articulación inmediata.</p>
+          </div>
+        </div>
+        <p class="critical-note">Alta conectividad no garantiza centralidad global ni alto flujo urbano. Una calle puede tener muchas conexiones directas y aun así ser periférica dentro de la estructura total. Interpretar solo CONN como "importancia" es un error frecuente.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="integration" id="integration">
+      <div class="metric-full red reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">INT — Integration</span>
+            <h3>Integración</h3>
+            <p class="metric-simple">"¿Qué tan fácil es llegar a esta calle desde el resto de la red?"</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → central, accesible</span>
+            <span class="badge low">Bajo → segregada, profunda</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Definición técnica</span>
+            <p>Mide cuán accesible es un elemento respecto del conjunto del sistema. Se deriva de la profundidad media o relativa: cuanto menor es la profundidad media desde una calle al resto, mayor es su integración. Es una medida de centralidad configuracional.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Dimensión que mide</span>
+            <p><strong>Centralidad configuracional.</strong> No se refiere a distancia métrica en metros, sino a posición relativa dentro de la estructura del sistema. Una calle integrada requiere, en promedio, menos pasos para conectarse con el resto de la red.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor alto</span>
+            <p>Calle central y accesible. Bien conectada con múltiples partes de la red. En muchos estudios, se asocia con mayor potencial de movimiento, copresencia y uso. Corresponde a los tonos cálidos en los mapas (naranja, rojo).</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor bajo</span>
+            <p>Posición más profunda o segregada respecto del conjunto. Requiere más pasos para conectarse con el resto de la red. Suele corresponder a calles interiores de barrio, bordes o sectores poco articulados.</p>
+          </div>
+        </div>
+
+        
+        <div style="margin-top:1.25rem;">
+          <div class="spectrum-bar"></div>
+          <div class="spectrum-labels">
+            <span>Segregada (bajo)</span>
+            <span>Media</span>
+            <span>Alta integración</span>
+          </div>
+        </div>
+
+        <p class="critical-note">Alta integración no equivale automáticamente a calle "mejor" o "más activa". Muestra una condición espacial favorable para la accesibilidad, pero no determina calidad urbana, actividad comercial o seguridad. Otros factores siempre intervienen.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="depth" id="depth">
+      <div class="metric-full gold reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">TD / MD — Total Depth · Mean Depth</span>
+            <h3>Profundidad Total y Media</h3>
+            <p class="metric-simple">"¿Qué tan lejos está esta calle del resto del sistema?"</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → más segregada</span>
+            <span class="badge low">Bajo → más cercana al sistema</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Total Depth (TD)</span>
+            <p>Suma de las distancias mínimas entre un elemento y todos los demás del sistema. En análisis topológicos, se expresan en pasos; en angulares, como costos de giro acumulados. Es la base para calcular integración.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Mean Depth (MD)</span>
+            <p>Profundidad total dividida por el número de elementos alcanzados. Expresa la distancia promedio desde un elemento al resto del sistema. Una profundidad media alta indica mayor segregación; una baja, mayor accesibilidad.</p>
+          </div>
+          <div class="span-2">
+            <span class="metric-section-label">Relación con integración</span>
+            <p>La integración es esencialmente el inverso de la profundidad: a mayor profundidad, menor integración, y viceversa. Por eso, comprender estas medidas ayuda a entender la lógica interna de la integración y sus variantes normalizadas (NAIN).</p>
+          </div>
+        </div>
+        <p class="critical-note">La profundidad total rara vez se interpreta sola en análisis urbanos. Su importancia principal es que alimenta otras métricas, sobre todo integración y NAIN. Usarla como indicador final sin ese contexto puede llevar a confusión.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="nodecount" id="nodecount">
+      <div class="metric-full teal reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">NC — Node Count</span>
+            <h3>Conteo de Nodos</h3>
+            <p class="metric-simple">"¿Cuántos elementos entran en el análisis desde este punto?"</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → mayor universo relacional</span>
+            <span class="badge low">Bajo → universo más limitado</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Definición técnica</span>
+            <p>Número de nodos o elementos considerados en el análisis respecto de un segmento o radio determinado. En análisis angulares normalizados, forma parte de los ajustes para calcular indicadores comparables entre sistemas distintos.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Para qué sirve</span>
+            <p>Permite conocer el universo relacional sobre el que se construyen métricas como NAIN y NACH. No describe centralidad o paso por sí mismo, pero es fundamental para interpretar correctamente esos indicadores derivados.</p>
+          </div>
+        </div>
+        <p class="critical-note">Node Count no es una métrica de interpretación urbana por sí sola. Ignorarlo puede llevar a interpretar NAIN y NACH como si fueran autónomas, cuando en realidad dependen del tamaño y estructura del sistema considerado.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="choice" id="choice">
+      <div class="metric-full warm reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">CH — Choice</span>
+            <h3>Choice (Elección)</h3>
+            <p class="metric-simple">"¿Por cuántas rutas pasa esta calle al conectar otros puntos de la red?"</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → corredor estratégico</span>
+            <span class="badge low">Bajo → ruta poco usada como paso</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Definición técnica</span>
+            <p>Mide cuántas veces un elemento cae dentro de las rutas mínimas entre pares de origen y destino de la red. En teoría de redes, equivale a <em>betweenness centrality</em>. Expresa el potencial de <strong>through-movement</strong>: la probabilidad de ser usado como ruta de paso.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Dimensión que mide</span>
+            <p><strong>Intermediación configuracional.</strong> A diferencia de la integración (cercanía al conjunto), choice mide qué tan importante es un elemento como corredor dentro de las trayectorias del sistema. Una calle puede ser estratégica para el paso sin ser el destino principal.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor alto</span>
+            <p>Gran importancia como ruta de conexión o paso. Muchas trayectorias probables entre orígenes y destinos pasan por esta calle. Suele corresponder a avenidas, vías estructurantes o corredores que conectan distintas partes de la ciudad.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor bajo</span>
+            <p>Menor protagonismo como elemento intermedio de trayectorias. No implica que la calle sea "mala", sino que el sistema no la usa intensivamente como ruta de paso. Normal en calles residenciales interiores.</p>
+          </div>
+        </div>
+        <p class="critical-note">Choice ≠ Integración. Una calle puede ser muy usada como ruta de paso y no ser especialmente central como destino, o viceversa. Interpretar choice como sinónimo de integración elimina una de las distinciones más valiosas del método.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="nain" id="nain">
+      <div class="metric-full red reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">NAIN — Normalised Angular Integration</span>
+            <h3>NAIN</h3>
+            <p class="metric-simple">"Integración angular ajustada para comparar entre sistemas o radios distintos."</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → muy accesible, central</span>
+            <span class="badge low">Bajo → segregada angularmente</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Definición técnica</span>
+            <p>Versión normalizada de la integración angular. Corrige los efectos del tamaño del sistema para permitir comparaciones más robustas entre redes o entre radios de análisis distintos. Se consolidó como una de las métricas más usadas en análisis segmentarios contemporáneos.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">¿Por qué angular?</span>
+            <p>Incorpora la lógica del giro dentro del desplazamiento: no solo cuenta pasos topológicos, sino que considera la continuidad direccional. Seguir recto tiene menor costo que girar pronunciadamente, lo que aproxima mejor los patrones reales de movimiento.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor alto</span>
+            <p>Segmento altamente accesible dentro de la red, considerando la lógica angular. En la práctica, suele corresponder a los ejes más directos y continuos dentro de la estructura urbana.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Diferencia con INT clásica</span>
+            <p>NAIN trabaja sobre segmentos (no líneas axiales completas) y usa pesos angulares. Suele ser preferida en análisis urbanos sobre redes de calles porque es más sensible a la geometría real del trazado.</p>
+          </div>
+        </div>
+        <p class="critical-note">NAIN puede producir falsa sensación de precisión si se interpreta sin contexto. Su valor depende de la representación usada, del radio aplicado y de la estructura de la red. Siempre leerla junto con NACH, conectividad y escala de análisis.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="nach" id="nach">
+      <div class="metric-full warm reveal">
+        <div class="metric-header">
+          <div class="metric-header-left">
+            <span class="metric-abbrev">NACH — Normalised Angular Choice</span>
+            <h3>NACH</h3>
+            <p class="metric-simple">"Choice angular ajustado: qué calles funcionan como rutas de paso en toda la red."</p>
+          </div>
+          <div class="hilo-badges">
+            <span class="hilo-label">Valores</span>
+            <span class="badge high">Alto → corredor estructurante</span>
+            <span class="badge low">Bajo → ruta secundaria</span>
+          </div>
+        </div>
+        <div class="metric-body">
+          <div>
+            <span class="metric-section-label">Definición técnica</span>
+            <p>Versión normalizada del angular choice. Busca hacer comparables los valores entre sistemas de distinto tamaño y entre radios diferentes, aplicada a la lógica de intermediación o paso. Muy usada en análisis segmentarios para representar jerarquías de movimiento potencial.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Dimensión que mide</span>
+            <p><strong>Potencial de paso angular normalizado.</strong> En lugar de preguntar qué tan cerca está una calle del resto, pregunta qué tan importante es como ruta intermedia dentro de los caminos más probables del sistema.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor alto</span>
+            <p>Alta relevancia como corredor de paso. Suele corresponder a ejes estructurantes, avenidas que conectan distintos sectores o vías que articulan la red a escala urbana. Son los ejes que "el sistema tiende a usar" para conectar origen y destino.</p>
+          </div>
+          <div>
+            <span class="metric-section-label">Valor bajo</span>
+            <p>Escasa relevancia como corredor de paso. Normal en calles residenciales, tramos interiores o zonas donde la red se organiza en torno a otros ejes estructurantes.</p>
+          </div>
+        </div>
+        <p class="critical-note">NACH expresa potencial configuracional, no conteos observados de flujo. No equivale a intensidad real de uso medida en terreno. Su utilidad aumenta cuando se contrasta con información empírica de movilidad, flujos u otras fuentes observacionales.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="geometricos" id="geometricos">
+      <h3>Atributos geométricos y de identificación</h3>
+
+      <p class="reveal">En las tablas exportadas desde QGIS o depthmapX suelen aparecer también campos auxiliares. No son métricas sintácticas en sentido estricto, pero son necesarios para contextualizar y cruzar resultados.</p>
+
+      <table class="comparison-table reveal">
+        <thead>
+          <tr>
+            <th>Campo</th>
+            <th>Significado</th>
+            <th>Utilidad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>segLEN</td>
+            <td>Longitud del segmento</td>
+            <td>Relacionar resultados sintácticos con geometría real; revisar si patrones se concentran en tramos largos o cortos</td>
+          </tr>
+          <tr>
+            <td>axLEN</td>
+            <td>Longitud de la línea axial asociada</td>
+            <td>Identificar el eje axial de origen cuando se trabaja con análisis combinados axial/segmentario</td>
+          </tr>
+          <tr>
+            <td>axid / axref</td>
+            <td>Identificador o referencia de la línea axial</td>
+            <td>Trazar la correspondencia entre segmentos y sus líneas axiales de origen</td>
+          </tr>
+          <tr>
+            <td>ref</td>
+            <td>Identificador del registro</td>
+            <td>Clave de unión para joins con otras capas (criminalidad, usos de suelo, etc.)</td>
+          </tr>
+          <tr>
+            <td>axCONN</td>
+            <td>Conectividad en el modelo axial</td>
+            <td>Distinguir de angCONN; son conceptualmente similares pero calculados sobre representaciones distintas</td>
+          </tr>
+          <tr>
+            <td>angCONN</td>
+            <td>Conectividad en el modelo segmentario/angular</td>
+            <td>Más relevante para análisis contemporáneos sobre redes segmentadas</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout warning reveal">
+        <span class="callout-icon">Importante</span>
+        <p>axCONN y angCONN no son equivalentes directos aunque miden el mismo concepto general. No conviene compararlos automáticamente como si fueran la misma variable.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="sintesis" id="sintesis">
+      <div class="synthesis-box reveal">
+        <h3>Síntesis: cuatro dimensiones del espacio</h3>
+        <div class="synthesis-grid">
+          <div class="synthesis-item">
+            <span class="dim-label">Dimensión 1</span>
+            <h4>Articulación local</h4>
+            <p>Cuántas conexiones directas tiene un elemento en su entorno inmediato.</p>
+            <div class="metrics-list">CONN, axCONN, angCONN</div>
+          </div>
+          <div class="synthesis-item">
+            <span class="dim-label">Dimensión 2</span>
+            <h4>Centralidad configuracional</h4>
+            <p>Qué tan accesible o central es un elemento respecto del sistema completo.</p>
+            <div class="metrics-list">INT, NAIN, Mean Depth</div>
+          </div>
+          <div class="synthesis-item">
+            <span class="dim-label">Dimensión 3</span>
+            <h4>Lejanía o segregación</h4>
+            <p>Qué tan profundo o alejado está un elemento del resto de la red.</p>
+            <div class="metrics-list">Total Depth, Mean Depth</div>
+          </div>
+          <div class="synthesis-item">
+            <span class="dim-label">Dimensión 4</span>
+            <h4>Intermediación / paso</h4>
+            <p>Qué tan importante es un elemento como corredor dentro de las trayectorias del sistema.</p>
+            <div class="metrics-list">Choice, NACH</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout critical reveal">
+        <span class="callout-icon">Advertencia general</span>
+        <p>Ninguna métrica debe interpretarse sola ni como verdad urbana completa. Space Syntax describe una dimensión muy poderosa de la ciudad —su estructura configuracional— pero no reemplaza factores como uso de suelo, calidad ambiental, percepción, seguridad, densidad o actividad observada.</p>
+      </div>
+    </section>
+
+    
+    <div class="references reveal">
+      <h3>Referencias del capítulo</h3>
+      <ol>
+        <li>Turner, A. (2004). <em>Depthmap 4: A researcher's handbook</em>. University College London.</li>
+        <li>van Nes, A., & Yamu, C. (2021). <em>Introduction to space syntax in urban studies</em>. Springer.</li>
+        <li>Hillier, B. (2007). <em>Space is the machine</em>. Space Syntax.</li>
+        <li>Yamu, C., van Nes, A., & Garau, C. (2021). Bill Hillier's legacy: Space syntax — A synopsis of basic concepts, measures, and empirical application. <em>Sustainability, 13</em>(6), 3394.</li>
+      </ol>
+    </div>
+
+    </div></details><details id="capitulo-3" ><summary>03　Lectura e interpretación de resultados</summary><div class="content-area">
+
+    <div class="chapter-intro reveal">
+      <span class="chapter-number">3.0 — Introducción</span>
+      <h2>El análisis comienza cuando termina el cálculo</h2>
+      <p class="lead">Una misma red puede producir resultados distintos según la representación elegida, el radio de análisis y el tipo de métrica. Leer un mapa de Space Syntax no consiste solo en identificar colores, sino en comprender qué propiedad espacial está siendo representada y bajo qué condiciones fue calculada.</p>
+    </div>
+
+    
+    <section data-section="colores" id="colores">
+      <h3>3.1 — Cómo leer mapas de color</h3>
+
+      <p class="reveal">En la mayoría de los mapas de Space Syntax, los colores expresan un gradiente de valores donde los tonos cálidos (naranja, rojo) suelen corresponder a valores más altos y los fríos (azul) a valores más bajos. Sin embargo, ese gradiente <strong>no tiene un significado universal independiente del indicador</strong>.</p>
+
+      <p class="reveal">Un rojo en integración no significa lo mismo que un rojo en choice. Un azul en NAIN no debe leerse igual que un azul en conectividad. El color solo indica posición relativa dentro de una distribución de valores, mientras que el sentido interpretativo depende del indicador representado.</p>
+
+      
+      <div class="diagram-container reveal">
+        <div style="margin-bottom:1rem;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:0.4rem;">Gradiente típico en mapas Space Syntax</div>
+          <div class="spectrum-bar" style="height:18px;border-radius:4px;"></div>
+          <div class="spectrum-labels">
+            <span>Valores bajos — segregado / poco paso</span>
+            <span>Valores altos — integrado / mucho paso</span>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0.75rem;margin-top:1.5rem;text-align:left;">
+          <div style="padding:0.75rem;background:#eef3fa;border-radius:3px;border-left:3px solid #2c4a7c;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.58rem;color:#2c4a7c;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.3rem;">Azul</div>
+            <div style="font-size:0.78rem;color:#2c2620;line-height:1.5;">Valor bajo. En integración: más segregada. En choice: menos usada como paso.</div>
+          </div>
+          <div style="padding:0.75rem;background:#fff8e1;border-radius:3px;border-left:3px solid #b8860b;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.58rem;color:#b8860b;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.3rem;">Amarillo / verde</div>
+            <div style="font-size:0.78rem;color:#2c2620;line-height:1.5;">Valor medio. Zona de transición entre alta y baja centralidad.</div>
+          </div>
+          <div style="padding:0.75rem;background:#fdf0ef;border-radius:3px;border-left:3px solid #c0392b;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.58rem;color:#c0392b;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.3rem;">Naranja / rojo</div>
+            <div style="font-size:0.78rem;color:#2c2620;line-height:1.5;">Valor alto. En integración: más accesible. En choice: más usada como corredor.</div>
+          </div>
+        </div>
+        <figcaption>La primera regla de lectura: revisar siempre qué métrica se está visualizando antes de interpretar el color.</figcaption>
+      </div>
+
+      <div class="callout warning reveal">
+        <span class="callout-icon">Regla de oro</span>
+        <p>Antes de interpretar cualquier mapa, verificar: (1) ¿Qué métrica muestra? (2) ¿Es axial o segmentario? (3) ¿Qué radio se usó? (4) ¿Están normalizados los valores? Sin ese contexto, el mapa puede ser visualmente impactante pero conceptualmente ambiguo.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="alta-int" id="alta-int">
+      <h3>3.2 — Calle alta en integración</h3>
+
+      <p class="reveal">Cuando una calle presenta un valor alto de integración, ello indica que ocupa una posición relativamente accesible dentro del sistema. Técnicamente, su profundidad media respecto de los demás elementos es menor, por lo que está configuracionalmente más cerca del conjunto.</p>
+
+      <p class="reveal">En términos urbanos, esto se interpreta como una posición <strong>central en sentido estructural</strong>, no geométrico. No significa estar "en el centro del mapa", sino estar bien conectada al resto del sistema: desde esa calle es relativamente fácil llegar a muchas otras partes de la red.</p>
+
+      <div class="callout definition reveal">
+        <span class="callout-icon">Qué significa en la práctica</span>
+        <p>Una calle alta en integración tiende a concentrar movimiento y accesibilidad. Hillier demostró que la integración está fuertemente relacionada con la manera en que el trazado organiza copresencia y movimiento en el espacio público. Muchos estudios han encontrado correlación entre alta integración y mayor intensidad de uso, presencia de comercio y actividad urbana.</p>
+      </div>
+
+      <p class="reveal">Sin embargo, <strong>una calle integrada no es automáticamente una calle activa</strong>. Su alta integración muestra una condición espacial favorable para la accesibilidad, pero no determina por sí sola calidad urbana, actividad comercial o seguridad. Es perfectamente posible que una calle presente alta integración y no concentre vida urbana significativa si otros factores no acompañan esa condición.</p>
+    </section>
+
+    
+    <section data-section="alto-choice" id="alto-choice">
+      <h3>3.3 — Calle alta en choice / NACH</h3>
+
+      <p class="reveal">Un valor alto de choice o NACH expresa que muchas trayectorias probables entre orígenes y destinos pasan por esa calle. Su rol es de <strong>corredor o ruta de paso</strong>, no necesariamente de destino central.</p>
+
+      <p class="reveal">En términos simples, una calle alta en choice es una calle "de paso": el sistema la usa para conectar otros puntos. Esto es distinto de ser un lugar central para quedarse o como destino dentro de la red.</p>
+
+      <div class="comparison-cards reveal">
+        <div class="cmp-card integration">
+          <span class="cmp-tag">Integración alta</span>
+          <h4>Calle como destino</h4>
+          <p>Es fácil llegar a ella desde muchos puntos. Tiende a acumular actividad y presencia de personas como lugar de llegada. Importante para accesibilidad y uso.</p>
+        </div>
+        <div class="cmp-card choice">
+          <span class="cmp-tag">Choice alto</span>
+          <h4>Calle como corredor</h4>
+          <p>Muchas rutas pasan por ella al conectar otros lugares. Su importancia es para el paso, no necesariamente para quedarse. Importante para flujo y conexión.</p>
+        </div>
+      </div>
+
+      <p class="reveal">Una calle puede ser alta en choice sin ser particularmente alta en integración. Algunas vías articulan grandes flujos de paso sin ser los destinos más accesibles del sistema. Esta diferencia es una de las distinciones más útiles de Space Syntax para interpretar jerarquías urbanas.</p>
+    </section>
+
+    
+    <section data-section="baja" id="baja">
+      <h3>3.4 — Calle con valores bajos</h3>
+
+      <p class="reveal">Una calle baja en integración suele interpretarse como más profunda o segregada respecto del conjunto. Configuracionalmente, está más lejos del resto de la red. En lectura urbana, esto puede corresponder a calles internas, residenciales, de borde o con menor articulación estructural.</p>
+
+      <p class="reveal">Una calle baja en choice indica escasa importancia como ruta intermedia. <strong>No implica que la calle sea "problemática"</strong>; simplemente no aparece como corredor relevante dentro de los recorridos mínimos del sistema. En muchos barrios residenciales esto es esperable y coherente con su carácter funcional.</p>
+
+      <div class="callout note reveal">
+        <span class="callout-icon">Nota interpretativa</span>
+        <p>Hillier ha señalado que la lógica espacial del espacio público y la del espacio residencial no son idénticas. En contextos residenciales suele existir una modulación deliberada del movimiento y la copresencia, por lo que valores bajos de integración y choice pueden ser perfectamente coherentes con el tipo de espacio analizado.</p>
+      </div>
+    </section>
+
+    
+    <section data-section="diferencias" id="diferencias">
+      <h3>3.5 — Centralidad, accesibilidad y paso: tres conceptos distintos</h3>
+
+      <p class="reveal">Es fundamental no mezclar conceptos que, aunque relacionados, no son equivalentes. La integración se refiere a accesibilidad configuracional. Choice se refiere a intermediación o potencial de paso. Conectividad mide articulación local inmediata.</p>
+
+      <table class="comparison-table reveal">
+        <thead>
+          <tr>
+            <th>Indicador</th>
+            <th>Pregunta que responde</th>
+            <th>Concepto urbano</th>
+            <th>No mide</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CONN</td>
+            <td>¿Con cuántas calles conecta directamente?</td>
+            <td>Articulación local</td>
+            <td>Centralidad global ni flujo real</td>
+          </tr>
+          <tr>
+            <td>INT / NAIN</td>
+            <td>¿Qué tan fácil es llegar aquí desde la red?</td>
+            <td>Centralidad configuracional / accesibilidad</td>
+            <td>Importancia como ruta de paso</td>
+          </tr>
+          <tr>
+            <td>TD / MD</td>
+            <td>¿Qué tan lejos está del resto del sistema?</td>
+            <td>Segregación o lejanía estructural</td>
+            <td>Centralidad ni paso por sí solos</td>
+          </tr>
+          <tr>
+            <td>Choice / NACH</td>
+            <td>¿Por cuántas rutas pasa esta calle?</td>
+            <td>Intermediación / potencial de paso</td>
+            <td>Accesibilidad como destino</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+    <section data-section="combinadas" id="combinadas">
+      <h3>3.6 — Lectura comparativa entre métricas</h3>
+
+      <p class="reveal">Una de las formas más útiles de interpretar resultados es combinar integración y choice. Esta lectura simultánea permite distinguir cuatro tipos de calles dentro de la red:</p>
+
+      <table class="matrix-table reveal">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Choice ALTO</th>
+            <th>Choice BAJO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Integración ALTA</th>
+            <td class="cell-hh">
+              <strong>Calle estructurante</strong><br>
+              Central como destino y como corredor. Máxima relevancia urbana. Suele concentrar actividad, comercio y flujo.
+            </td>
+            <td class="cell-hl">
+              <strong>Nodo de acceso local</strong><br>
+              Muy accesible pero poco usada como paso. Puede ser importante para un sector sin ser un corredor de conexión.
+            </td>
+          </tr>
+          <tr>
+            <th>Integración BAJA</th>
+            <td class="cell-lh">
+              <strong>Corredor de paso segregado</strong><br>
+              Se usa para cruzar pero no es un destino accesible. Puede corresponder a vías de borde, periféricas o de circunvalación.
+            </td>
+            <td class="cell-ll">
+              <strong>Calle residencial / interior</strong><br>
+              Poco central y poco usada como paso. Normal en zonas residenciales, interiores de barrio o calles cul-de-sac.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="reveal">Esta matriz es una herramienta interpretativa conceptual, no un algoritmo de clasificación automática. En la práctica, los valores son continuos y la mayoría de las calles caen en zonas intermedias.</p>
+    </section>
+
+    
+    <section data-section="radios" id="radios">
+      <h3>3.7 — Radios de análisis</h3>
+
+      <p class="reveal">El radio de análisis define hasta dónde se consideran las relaciones espaciales desde cada elemento. Esta decisión tiene efectos directos sobre los resultados: modifica el universo de relaciones que se toman en cuenta para cada calle o segmento.</p>
+
+      <div class="radio-visual reveal">
+        <div class="radio-card">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="width:80px;height:80px;">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#e8e0d4" stroke-width="1"/>
+            <circle cx="60" cy="60" r="35" fill="none" stroke="#c8bfb0" stroke-width="1"/>
+            <circle cx="60" cy="60" r="18" fill="rgba(192,57,43,0.15)" stroke="#c0392b" stroke-width="1.5"/>
+            <circle cx="60" cy="60" r="6" fill="#c0392b"/>
+            
+            <circle cx="75" cy="48" r="3" fill="#4a7cb8"/>
+            <circle cx="50" cy="72" r="3" fill="#4a7cb8"/>
+            <circle cx="72" cy="75" r="3" fill="#4a7cb8"/>
+            <line x1="60" y1="60" x2="75" y2="48" stroke="#4a7cb8" stroke-width="1" opacity="0.4"/>
+            <line x1="60" y1="60" x2="50" y2="72" stroke="#4a7cb8" stroke-width="1" opacity="0.4"/>
+            <line x1="60" y1="60" x2="72" y2="75" stroke="#4a7cb8" stroke-width="1" opacity="0.4"/>
+            
+            <circle cx="30" cy="30" r="3" fill="#c8bfb0"/>
+            <circle cx="95" cy="40" r="3" fill="#c8bfb0"/>
+            <circle cx="25" cy="85" r="3" fill="#c8bfb0"/>
+          </svg>
+          <h4>Radio local</h4>
+          <p>Solo considera relaciones en un radio acotado. Revela estructura barrial, accesibilidad de proximidad y articulación de entorno inmediato.</p>
+        </div>
+        <div class="radio-card">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="width:80px;height:80px;">
+            <circle cx="60" cy="60" r="52" fill="rgba(74,124,184,0.08)" stroke="#4a7cb8" stroke-width="1.5"/>
+            <circle cx="60" cy="60" r="6" fill="#1a2a4a"/>
+            
+            <circle cx="30" cy="30" r="3" fill="#4a7cb8"/>
+            <circle cx="95" cy="40" r="3" fill="#4a7cb8"/>
+            <circle cx="25" cy="85" r="3" fill="#4a7cb8"/>
+            <circle cx="75" cy="48" r="3" fill="#4a7cb8"/>
+            <circle cx="50" cy="72" r="3" fill="#4a7cb8"/>
+            <circle cx="95" cy="90" r="3" fill="#4a7cb8"/>
+            <line x1="60" y1="60" x2="30" y2="30" stroke="#4a7cb8" stroke-width="0.8" opacity="0.3"/>
+            <line x1="60" y1="60" x2="95" y2="40" stroke="#4a7cb8" stroke-width="0.8" opacity="0.3"/>
+            <line x1="60" y1="60" x2="25" y2="85" stroke="#4a7cb8" stroke-width="0.8" opacity="0.3"/>
+            <line x1="60" y1="60" x2="75" y2="48" stroke="#4a7cb8" stroke-width="0.8" opacity="0.3"/>
+            <line x1="60" y1="60" x2="50" y2="72" stroke="#4a7cb8" stroke-width="0.8" opacity="0.3"/>
+            <line x1="60" y1="60" x2="95" y2="90" stroke="#4a7cb8" stroke-width="0.8" opacity="0.3"/>
+          </svg>
+          <h4>Radio global</h4>
+          <p>Considera toda la red. Revela estructura general, centralidades amplias y jerarquías del sistema urbano completo.</p>
+        </div>
+      </div>
+
+      <table class="comparison-table reveal">
+        <thead>
+          <tr>
+            <th>Tipo de radio</th>
+            <th>Definición</th>
+            <th>Qué revela</th>
+            <th>Cuándo usarlo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Global (Rn)</td>
+            <td>Todo el sistema, sin restricción</td>
+            <td>Centralidades globales, jerarquía general de la red</td>
+            <td>Estructura urbana total, comparación entre sectores</td>
+          </tr>
+          <tr>
+            <td>Local (R3, R4…)</td>
+            <td>N pasos topológicos desde cada elemento</td>
+            <td>Articulación barrial, accesibilidad de proximidad</td>
+            <td>Análisis de sectores específicos, escala peatonal</td>
+          </tr>
+          <tr>
+            <td>Métrico (R400, R800…)</td>
+            <td>Distancia real en metros desde cada elemento</td>
+            <td>Alcance caminable, movilidad a escala humana</td>
+            <td>Estudios peatonales, isócronas de accesibilidad</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout critical reveal">
+        <span class="callout-icon">Regla metodológica</span>
+        <p>En un documento académico, no basta con reportar un valor de integración o choice. Siempre se debe indicar el radio usado y justificarlo en función del problema de investigación. Una misma calle puede ser muy integrada localmente y medianamente integrada globalmente: ambas son afirmaciones válidas, pero no intercambiables.</p>
+      </div>
+
+      <h4>Integración local vs. global</h4>
+      <p class="reveal">La relación entre integración local y global varía según el tipo de red. En ciertas ciudades, lo local y lo global se refuerzan; en otras, están más desacoplados. Cuando una ciudad presenta alta correspondencia entre ambas escalas, su estructura es más continua y legible. Cuando están desacopladas, pueden existir fragmentaciones o centralidades barriales relativamente aisladas de la lógica general.</p>
+    </section>
+
+    
+    <section data-section="errores" id="errores">
+      <h3>3.8 — Errores frecuentes de interpretación</h3>
+
+      <div class="metric-grid reveal">
+        <div class="metric-card">
+          <span class="metric-tag">Error 1</span>
+          <h4>Leer todas las métricas como "importancia"</h4>
+          <p>Tratar integración, choice y conectividad como si midieran lo mismo —importancia genérica— borra las diferencias entre accesibilidad, intermediación y articulación local. Reduce el análisis a una jerarquía demasiado simple.</p>
+        </div>
+        <div class="metric-card">
+          <span class="metric-tag">Error 2</span>
+          <h4>Asumir que valor alto = calidad urbana</h4>
+          <p>Alta integración puede concentrar movimiento, pero no garantiza que la calle sea agradable, segura o activa. Una calle baja en choice puede ser poco estratégica para el paso y aun así tener valor urbano significativo.</p>
+        </div>
+        <div class="metric-card">
+          <span class="metric-tag">Error 3</span>
+          <h4>No indicar el radio de análisis</h4>
+          <p>Decir "esta calle es integrada" sin indicar el radio es impreciso. La misma calle puede ser muy integrada localmente y solo medianamente global. El radio es parte sustantiva del resultado, no un detalle técnico menor.</p>
+        </div>
+        <div class="metric-card">
+          <span class="metric-tag">Error 4</span>
+          <h4>Confundir representaciones</h4>
+          <p>Leer valores axiales como si fueran angulares, o comparar métricas calculadas sobre representaciones distintas, genera errores conceptuales. Siempre se debe saber sobre qué representación fue calculado cada valor.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <div class="references reveal">
+      <h3>Referencias del capítulo</h3>
+      <ol>
+        <li>Turner, A. (2004). <em>Depthmap 4: A researcher's handbook</em>. University College London.</li>
+        <li>van Nes, A., & Yamu, C. (2021). <em>Introduction to space syntax in urban studies</em>. Springer.</li>
+        <li>Hillier, B. (2007). <em>Space is the machine</em>. Space Syntax.</li>
+        <li>Yamu, C., van Nes, A., & Garau, C. (2021). Bill Hillier's legacy: Space syntax — A synopsis of basic concepts, measures, and empirical application. <em>Sustainability, 13</em>(6), 3394.</li>
+        <li>Hillier, B., & Sahbaz, O. (2005). High resolution analysis of crime patterns in urban street networks: An initial statistical sketch from an ongoing study of a London borough. <em>Proceedings, 5th International Space Syntax Symposium</em>.</li>
+      </ol>
+    </div>
+
+    </div></details><details id="capitulo-4" ><summary>04　Aplicaciones y caso Cerrillos</summary><div class="content-area">
+
+    <div class="chapter-intro reveal">
+      <span class="chapter-number">4.0 — Estado del capítulo</span>
+      <h2>EN DESARROLLO</h2>
+      <p class="lead">Este capítulo documenta el análisis aplicado a Cerrillos. Se irá completando a medida que avanza la investigación.</p>
+    </div>
+
+    <div class="wip-banner reveal">
+      <div class="wip-icon">🗺</div>
+      <div class="wip-text">
+        <h3>Capítulo en desarrollo activo</h3>
+        <p>Los capítulos 1–3 cubren la base teórica y metodológica. Este capítulo registrará los resultados del análisis de Cerrillos: configuración de la red vial, cruce con estadísticas de criminalidad y lectura de patrones espaciales.</p>
+      </div>
+    </div>
+
+    
+    <section data-section="contexto" id="contexto">
+      <h3>4.1 — Contexto del caso de estudio</h3>
+
+      <p class="reveal">La comuna de Cerrillos (CUT <code style="font-family:'JetBrains Mono',monospace;font-size:0.85em;background:#eee;padding:0.1em 0.3em;border-radius:2px;">13103</code>) forma parte de la zona poniente del Gran Santiago. Su estructura urbana combina tejido residencial consolidado, corredores industriales heredados y sectores de borde metropolitano, lo que la convierte en un caso de interés para examinar cómo la configuración espacial se relaciona con la distribución de fenómenos como la criminalidad.</p>
+
+      <p class="reveal">El análisis Space Syntax de la red vial ya fue calculado en QGIS: los parámetros de integración y choice (global y local) están disponibles. El siguiente paso es cruzar esos valores con estadísticas de criminalidad por manzana censal.</p>
+
+      <div class="callout note reveal">
+        <span class="callout-icon">Marco teórico aplicado</span>
+        <p>El análisis sigue el marco de <strong>Hillier & Sahbaz (2005)</strong> y <strong>Hillier et al. (1993)</strong>, que relacionan configuración espacial con seguridad urbana: la distribución de crímenes no es aleatoria, sino que tiende a concentrarse en calles con determinadas propiedades configuracionales —típicamente baja integración o bajo choice— donde la copresencia espontánea es menor.</p>
+      </div>
+
+
+      <div class="ss-map-card" id="mapa-cerro-navia">
+        <h4>Esquema ilustrativo — Caso Cerro Navia</h4>
+        <p>Visualización ilustrativa de ejes con distintos niveles de integración/choice para el caso de Cerro Navia.</p>
+        <svg viewBox="0 0 760 360" role="img" aria-label="Esquema de Cerro Navia para referencia Space Syntax">
+          <rect x="0" y="0" width="760" height="360" fill="#eef1f4"/>
+          <rect x="70" y="40" width="620" height="280" rx="10" fill="#f8fafc" stroke="#c8d0da"/>
+          <text x="90" y="65" font-size="14" fill="#334155" font-family="JetBrains Mono, monospace">CERRO NAVIA · ESQUEMA ILUSTRATIVO</text>
+
+          <line x1="110" y1="95" x2="650" y2="95" stroke="#d97706" stroke-width="8"/>
+          <line x1="110" y1="165" x2="650" y2="165" stroke="#0ea5e9" stroke-width="7"/>
+          <line x1="110" y1="235" x2="650" y2="235" stroke="#10b981" stroke-width="7"/>
+          <line x1="150" y1="80" x2="150" y2="295" stroke="#ef4444" stroke-width="7"/>
+          <line x1="260" y1="80" x2="260" y2="295" stroke="#8b5cf6" stroke-width="6"/>
+          <line x1="385" y1="80" x2="385" y2="295" stroke="#3b82f6" stroke-width="6"/>
+          <line x1="520" y1="80" x2="520" y2="295" stroke="#f43f5e" stroke-width="6"/>
+          <line x1="620" y1="80" x2="620" y2="295" stroke="#64748b" stroke-width="5"/>
+
+          <line x1="95" y1="285" x2="670" y2="120" stroke="#1f2937" stroke-width="4" opacity="0.55"/>
+          <line x1="120" y1="70" x2="640" y2="310" stroke="#1f2937" stroke-width="4" opacity="0.4"/>
+
+          <circle cx="260" cy="165" r="9" fill="#111827"/>
+          <circle cx="385" cy="235" r="9" fill="#111827"/>
+          <circle cx="520" cy="165" r="9" fill="#111827"/>
+
+          <text x="275" y="160" font-size="10" fill="#0f172a" font-family="JetBrains Mono, monospace">nodo central</text>
+          <text x="532" y="160" font-size="10" fill="#0f172a" font-family="JetBrains Mono, monospace">eje choice alto</text>
+          <text x="396" y="250" font-size="10" fill="#0f172a" font-family="JetBrains Mono, monospace">integración local</text>
+        </svg>
+      </div>
+    </section>
+
+    
+    <section data-section="proximos" id="proximos">
+      <h3>4.2 — Contenidos por desarrollar</h3>
+
+      <ul class="upcoming-list reveal">
+        <li>
+          <span class="li-num">4.3</span>
+          <div>
+            <strong>Resultados del análisis Space Syntax de Cerrillos</strong>
+            <span>Lectura de los mapas de integración y choice. Identificación de ejes estructurantes, zonas segregadas y jerarquía configuracional de la red vial.</span>
+          </div>
+        </li>
+        <li>
+          <span class="li-num">4.4</span>
+          <div>
+            <strong>Preparación y join de datos de criminalidad</strong>
+            <span>Workflow en QGIS: limpieza del CSV del repositorio bastianolea/delincuencia_chile, join con geometrías de manzanas INE 2017 (CUT 13103), overlay con la capa de red Space Syntax.</span>
+          </div>
+        </li>
+        <li>
+          <span class="li-num">4.5</span>
+          <div>
+            <strong>Análisis de correlación espacial</strong>
+            <span>Cruce entre valores de integración/choice y tasas de criminalidad por manzana. ¿Los delitos se concentran en zonas de baja o alta integración? ¿En corredores de alto choice?</span>
+          </div>
+        </li>
+        <li>
+          <span class="li-num">4.6</span>
+          <div>
+            <strong>Interpretación de resultados bajo el marco de Hillier & Sahbaz</strong>
+            <span>Cada patrón posible —criminalidad en baja integración, en alta integración, o sin correlación— tiene una lectura analítica distinta y justificable dentro del marco teórico.</span>
+          </div>
+        </li>
+        <li>
+          <span class="li-num">4.7</span>
+          <div>
+            <strong>Capas adicionales: usos de suelo y plan regulador</strong>
+            <span>Incorporación de datos del geoportal MINVU IDE para enriquecer la lectura con información de usos y normativa urbana.</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    
+    <section data-section="fuentes" id="fuentes">
+      <h3>4.3 — Fuentes de datos del análisis</h3>
+
+      <p class="reveal">Estas son las fuentes de datos identificadas para el análisis aplicado. Se irán actualizando con notas metodológicas sobre su uso efectivo.</p>
+
+      <div class="reveal">
+        <div class="source-card">
+          <div class="src-icon">GH<br>CSV</div>
+          <div class="src-body">
+            <h4>Criminalidad — bastianolea/delincuencia_chile</h4>
+            <p>Estadísticas de criminalidad Chile limpias y en formato compatible con QGIS. Fuente preferida frente a CEAD (que entrega solo PDFs/tablas). Permite join directo con geometrías censales.</p>
+            <a href="https://github.com/bastianolea/delincuencia_chile" target="_blank">github.com/bastianolea/delincuencia_chile →</a>
+          </div>
+        </div>
+
+        <div class="source-card">
+          <div class="src-icon">INE<br>SHP</div>
+          <div class="src-body">
+            <h4>Manzanas censales — INE Geodatos Abiertos (Census 2017)</h4>
+            <p>Shapefiles de manzanas censales. Filtrar por CUT 13103 para obtener solo la comuna de Cerrillos. Se usa como geometría base para el join con los datos de criminalidad.</p>
+            <a href="https://www.ine.gob.cl/herramientas/portal-de-mapas/geodatos-abiertos" target="_blank">ine.gob.cl/geodatos-abiertos →</a>
+          </div>
+        </div>
+
+        <div class="source-card">
+          <div class="src-icon">QGIS<br>NET</div>
+          <div class="src-body">
+            <h4>Red vial Space Syntax — QGIS (ya calculada)</h4>
+            <p>Capa con los parámetros sintácticos calculados: integración y choice globales y locales. Base del análisis. El cruce se hace mediante overlay espacial con la capa de manzanas.</p>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:0.65rem;color:var(--muted);">Local · ya disponible</span>
+          </div>
+        </div>
+
+        <div class="source-card">
+          <div class="src-icon">MIN<br>VU</div>
+          <div class="src-body">
+            <h4>Usos de suelo — MINVU IDE Geoportal</h4>
+            <p>Datos de usos de suelo y plan regulador. Capa adicional para enriquecer la interpretación con normativa y actividades urbanas existentes.</p>
+            <a href="https://ide.minvu.cl" target="_blank">ide.minvu.cl →</a>
+          </div>
+        </div>
+
+        <div class="source-card">
+          <div class="src-icon">CEA<br>D</div>
+          <div class="src-body">
+            <h4>CEAD — Centro de Estudios y Análisis del Delito</h4>
+            <p>Fuente oficial de estadísticas de criminalidad. Limitado a PDFs y tablas HTML, lo que dificulta el procesamiento en GIS. Se usa como referencia de validación, no como fuente principal.</p>
+            <a href="https://cead.spd.gov.cl" target="_blank">cead.spd.gov.cl →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </div></details></div></main><div class="duo"><a href="../../proyectos/atlas-salmonicultura/"><img loading="lazy" src="../../proyectos/atlas-salmonicultura/img/sintesis.jpg" alt=""><div><small>← ANTERIOR</small><b>Atlas de la salmonicultura</b></div></a><a href="../../investigacion/textos/villa-frei.html"><div><small>SIGUIENTE →</small><b>Villa Frei para armar</b></div><img loading="lazy" src="../../assets/portadas/villa-frei.svg" alt=""></a></div><footer><a href="../../">Ver todo el portafolio ↗</a><a href="#inicio">Volver arriba ↑</a></footer><dialog aria-label="Visor de imágenes"><div class="viewer"><button data-prev aria-label="Anterior">←</button><output></output><button data-next aria-label="Siguiente">→</button><button data-zoom>Zoom ±</button><button data-close autofocus>Cerrar ×</button></div><div class="zoom"><img alt=""></div></dialog><script src="../../assets/interior.js"></script></body></html>
