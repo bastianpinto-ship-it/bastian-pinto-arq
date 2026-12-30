@@ -15,6 +15,14 @@ Portafolio de **Bastián Pinto Gallardo**: arquitectura, investigación territor
 
 Sitio: https://bastianpinto-ship-it.github.io/bastian-pinto-arq/
 
+## [Investigación escrita](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/) · EN DESARROLLO
+
+- [La desigualdad suspendida en el aire](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#desigualdad) · Espacio público · Santiago · **EN DESARROLLO**
+- [Santiago traducido](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#lastarria) · Historia urbana · Lastarria · **EN DESARROLLO**
+- [Villa Frei para armar](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#villa-frei) · Vivienda colectiva · CORVI · **EN DESARROLLO**
+- [¿Dónde termina la red peatonal?](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#campus) · Space Syntax · Estación Central · **EN DESARROLLO**
+- [Pontón mitigador en Aysén](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#ponton) · Arquitectura acuícola · IMTA · **EN DESARROLLO**
+
 ## Capturas
 
 ![Los canales de Aysén](assets/atlas-aysen.png)
