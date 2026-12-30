@@ -1,0 +1,66 @@
+# Fuentes
+
+Todas las cifras y medidas del atlas vienen de estas fuentes. Lo que no tiene fuente directa se marca [I] (interpretado) en las láminas.
+
+- FAO, Salmonicultura en Chile (a1290s04) https://www.fao.org/docrep/pdf/011/a1290s/a1290s04.pdf
+- AKVA Group, Wavemaster steel pens https://www.akvagroup.com/sea-based/marine-infrastructure/steel-pens/
+- AKVA Group, Polarcirkel plastic pens https://www.akvagroup.com/plastic-pens/
+- SEA, CES Estero Palvitad (Cultivos Yadrán) https://firma.sea.gob.cl/publicaciones/c0/19/2142680762
+- SEA, CES Canal Darwin, Isla Italia https://firma.sea.gob.cl/publicaciones/52/7d/2144531711
+- SNIFA, Ampliación CES Isla Melchor https://snifa.sma.gob.cl/General/Descargar/1107024968
+- vLex, Ampliación centro de engorda de salmónidos (DIA) https://vlex.cl/vid/ampliacion-centro-engorda-salmonidos-945407199
+- Tesis UCSC (jaulas HDPE 40 m) https://tesis.ucsc.cl/bitstreams/5448187e-7a94-4b43-a7d7-b4b221eaab03/download
+- Bisagras de goma moldeada o nylon, Ø 35–50 mm; vigas canal 100×50×5 a 200×70×6 mm; parrilla dentada 25×5 a 38×5 mm o plancha de 2–3 mm; acero A36/A572 galvanizado en caliente; flotadores PE rotomoldeados o soplados con relleno EPS; baranda de 1000 mm con gancho para la red; postes para red lobera, pajarera e izado. [F, AKVA Wavemaster] https://blog.akvagroup.com/sea-based/marine-infrastructure/steel-pens/flexible-user-friendly-design
+- 1. Escape por rotura de red: unos 42.000 coho de dos jaulas de Marine Farm, Calbuco, por una rotura en la red; se investiga si la causaron terceros; 3 % recapturado. https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2025/10/07/cifran-en-42-mil-los-salmones-que-escaparon-desde-jaulas-de-empresa-en-calbuco-han-recapturado-el-3.shtml
+- 2. Lobos marinos: entran por puntos flojos o rotos de la red antidepredadores; la tensión se revisa a diario; el cerco impide que suban al pasillo; separadores cada 4 jaulas; 26 lobos y 8.562 salmones muertos en interacciones reportadas. Subpesca, informe FIPA https://subpesca.cl/fipa/613/articles-117907_informe_final.pdf
+- 3. Falla del fondeo por temporal: Blumar, centro Caicura (Hualaihué), 27 jun 2020: un viento de alta intensidad dañó el sistema de soporte; 16 de 18 jaulas afectadas, 875.144 salmones en el centro. https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2020/06/28/confirman-fuga-los-lagos-16-18-jaulas-albergan-mas-800-mil-salmones-fueron-afectadas.shtml
+- 4. Fouling: reduce el flujo y el oxígeno, suma peso, quita flotabilidad y altera el fondeo; ascidias, poliquetos, algas, bivalvos e hidrozoos; controlarlo cuesta 5–10 % del costo de producción. IFOP para Subpesca, 2013 https://source.subpesca.cl/portal/618/articles-81701_documento.pdf
+- 6. Sedimento orgánico y anaerobia: 403 de 1.302 INFA (31 %) en áreas protegidas de la Patagonia anaeróbicas, 2012 a jul 2023 (datos de Fundación Terram, en columna de opinión). https://www.ciperchile.cl/2024/12/24/areas-protegidas-de-la-patagonia-estan-asfixiadas-por-el-cultivo-industrial-de-salmones/
+- Wellboat Patagon XI: 79,8 × 17,2 m, calado 6,5 m, 3.000 m³ en 2 bodegas, 400 t de salmón vivo, 18 tripulantes, ~12 nudos, 2 propulsores transversales Schottel, UV y filtros autolimpiantes. https://www.bairdmaritime.com/fishing/processing/vessel-review-patagon-xi-large-chilean-wellboat-with-3000-cubic-metre-transport-capacity
+- Wellboat Orca Yka (Naviera Orca): 79,27 × 15 m, 2.800 m³, 400 t, 14 tripulantes, motor Yanmar 2.999 kW, 2 auxiliares, 1 grúa, carga por vacío y presión sin bombas, filtrado de piojos, UV, RSW. https://www.bairdmaritime.com/fishing/processing/vessel-review-orca-yka-chiles-naviera-orca-opts-for-norwegian-built-live-salmon-transporter
+- Barcaza Griega (Toptainer): 70 × 16 m; carga de la industria entre Los Lagos, Aysén y Magallanes. https://www.mundomaritimo.cl/noticias/editor/53562
+- Lancha Laura Victoria: 17 × 6 m, 49 TRG. https://www.mundomaritimo.cl/noticias/rumbo-a-chiloe-parte-lancha-construida-en-talcahuano
+- Catamarán Damen 2409: 23,9 × 9,0 m, calado 1,7 m, cubierta de trabajo ≈ 55 m², 13 nudos (fabricante; uso en Chile no verificado). https://www.damen.com/vessels/aquaculture-vessels/service-vessels/aquaculture-service-catamaran-2409
+- RAS Los Arrayanes (Salmones Austral, Cochamó): 99,5 % de recirculación, 30 g → 300–500 g, 3 unidades (invierno, verano, post-smolt), estanques de salinidad 1.250 m³, tratamiento en 5 etapas, ducto, muelle y plataforma de carga a wellboat. https://www.seafoodsource.com/news/premium/aquaculture/salmones-austral-says-its-new-cutting-edge-ras-will-change-how-it-farms-salmon
+- RAS MultiSea (Pargua): 2.000 t/año = 6,5 millones de smolts de 170–500 g. https://www.seafoodsource.com/news/premium/aquaculture/multiexport-usd-6-5-million-smolt-ras-farm-slated-to-begin-production-in-q3-2022
+- Planta Salmones Aysén (Puerto Montt), DIA: predio 14.000 m², recepción 200 t/día, 4.800 t/mes, 749 trabajadores en 3 turnos, 12 túneles de congelado, cámara −20 °C, frigorífico, cámara 0 °C, hielo 10 t/día, flow ice 200 m³/día, RILes con filtro rotatorio y 2 piscinas de 90 m³, pasos del proceso. https://firma.sea.gob.cl/publicaciones/57/ae/2146533456.pdf
+- Planta Salmones Antártica (Chonchi), DIA 2004: 7,57 ha, 40.000 t/año. https://vlex.cl/vid/nueva-planta-proceso-salmones-928961251
+- Taller B & B Nets (Cisnes), fiscalización SMA 2020: losa 2.530 m², bodega 15 × 25 m, pretil 1,5 m, pilas > 12 m, ecualización 100 m³ (5 observados), coagulante, polímero, filtro prensa, descarga 0–30 m³/día, 1.000 redes/temporada y 700.000 m²/mes, ~4.000 bolsas de lodo en 2020. https://snifa.sma.gob.cl/General/Descargar/1104255125
+- Cifras 2024 (cadena): cosecha 704.832 t (salar 468.999, coho 202.098, trucha 33.709); 272,88 millones de smolts sembrados; exportaciones USD 6.392 millones; precios salar 9,94 y coho 6,97 USD/kg. Informe "Indicadores Productivos 2024" (RPL con Aquabench, datos de Sernapesca y Salmobench). https://infosalmon.cl/wp-content/uploads/2025/02/Indicadores-Productivos-2024.pdf
+- MariSource, incubadora vertical de 8 bandejas https://www.agriculture-xprt.com/products/8-tray-vertical-incubator-for-salmon-503457
+- Eurofish, guía de recirculación https://eurofish.dk/guide-to-recirculation-aquaculture-chapter-2-continued-2/
+- WWF, León-Muñoz y otros 2007, salmonicultura en lagos https://www.wwf.or.jp/activities/lib/pdf/2007salmoniculturajunio.pdf
+- FNE vía DF 2019 (proveedores de alimento) https://www.df.cl/empresas/industria/informe-de-la-fne-revela-el-poder-de-la-industria-productora-de
+- ODEPA 2003 (demanda e ingredientes de alimento) https://www.odepa.gob.cl/publicaciones/articulos/la-industria-del-salmon-en-chile-una-oportunidad-para-la-agricultura-del-sur
+- Embajada de Noruega, Chilean Aquaculture Market Report 2023 https://www.norway.no/contentassets/c4ad499898cd44f9a125e5d3fe22b5b4/chilean-aquaculture-market-report-2023.pdf
+- SalmonBusiness 2019 (Salmofood Castro) https://www.salmonbusiness.com/salmon-feed-producer-expands-by-100000-tonnes-per-year/
+- Aquafeed 2024 (BioMar consolida en Pargua) https://aquafeed.com/newsroom/news/biomar-chile-to-consolidate-aquafeed-production-at-pargua-plants-by-2025
+- Skretting, indicadores ASC (Osorno y Pargua) https://www.skretting.com/contentassets/737a7125b4e6490eab86f8c02420b386/resumen-indicadores-asc.pdf
+- Aquafeed 2023 (FCR de los 10 mejores centros) https://www.aquafeed.com/newsroom/news/skretting-unveils-production-results-in-atlantic-and-pacific-salmon-in-chile
+- Draganovic, WUR 2013 (proceso de extrusión) https://edepot.wur.nl/277586
+- SeafoodSource 2025 (exportaciones 2024 por mercado, Aduanas) https://www.seafoodsource.com/news/supply-trade/obstacles-both-domestic-and-abroad-take-toll-on-chile-s-2024-salmon-exports
+- Terram, exportaciones 2012–2024 https://www.terram.cl/descargar/Exportaciones-de-la-industria-salmonera-en-Chile-2012-2024.pdf
+- CPI / Salmonexpert 2025 (aeropuertos) https://cpichile.org/infraestructura-del-aeropuerto-de-santiago-desafio-para-la-exportacion-de-salmon-chileno/
+- Maersk 2024 (frío en Puerto Montt) https://www.maersk.com/es-mx/news/articles/2024/04/15/integrated-logistics-for-the-salmon-industry-insights-from-aquasur
+- SEA, DIA Glaciares Dos, ensilaje masivo Cholgo https://firma.sea.gob.cl/publicaciones/49/23/2156279786
+- SMA 2025, fiscalización CES Sotomo https://snifa.sma.gob.cl/General/Descargar/1104396670
+- Fundación Terram, cartilla de régimen jurídico ambiental 2026 https://www.terram.cl/descargar/recursos_naturales/salmonicultura/Cartilla-Regimen-J.A.-Salmonicultura-2026.pdf
+- CIPER, columna de Fundación Terram 2026 (subdivisión de ACS; opinión) https://www.ciperchile.cl/?p=194467
+- Subpesca, Informe Técnico D.Ac. N.º 121, ACS 49A https://www.subpesca.cl/portal/616/articles-120924_documento.pdf
+- Nofima, sistemas de cultivo https://nofima.com/worth-knowing/a-brief-overview-of-fish-farming-systems/
+- The Fish Site, tecnologías en mar https://thefishsite.com/articles/emerging-sea-based-farming-technologies-a-review
+- Bloomberg 2018, Ocean Farm 1 https://brp-prod-bcc.bloomberg.com/news/articles/2018-07-30/this-300-million-deepwater-platform-houses-1-5-million-salmon
+- SeafoodSource 2026, IMTA con macroalgas https://www.seafoodsource.com/news/aquaculture/chile-relaxes-regulation-to-clear-path-for-multitrophic-aquaculture-at-salmon-farms
+- Revista AQUA 2016 con T. Chopin (IMTA) https://chopinlab.ext.unb.ca/articles/files/AQUA-196%20Julio%202016.pdf
+- Fish Farming Expert 2024 (RAS y offshore en Chile) https://www.fishfarmingexpert.com/atlantic-sapphire-cermaq-chile-salmon/offshore-salmon-farming-rules-will-influence-land-based-production-in-chile/1777807
+- Fish Farming Expert 2023 (post-smolt Los Arrayanes) https://fishfarmingexpert.com/chile-ras-smolt-facility-salmones-austral/salmones-austral-finally-cuts-the-ribbon-at-post-smolt-facility/1499757
+- Eurofish 2017, agua nueva por kg (30 / 3 / 0,2 m³) https://eurofish.dk/guide-to-recirculation-aquaculture/
+- The Fish Site, flujo híbrido (Rabobank) https://thefishsite.com/articles/the-dawn-of-the-hybrid-flow-through-era
+- The Fish Site 2022, ensayo Preline con Lerøy https://thefishsite.com/es/articles/new-trial-backs-semi-closed-containment-salmon-aquaculture-preline
+- Wild Fish, Closed Containment Review 2022 (organización que promueve sistemas cerrados) https://wildfish.org/wp-content/uploads/2023/10/Closed-Containment-Review-2022-1-min.pdf
+- DNV 2020, Ocean Farm 1 (Ø 110 m, 69 m, 250.000 m³) https://www.dnv.com/news/ocean-farm-1-receives-first-ever-offshore-fish-farming-class-certificate-from-dnv-gl-165626
+- Baird Maritime 2020, Havfarm 1 https://www.bairdmaritime.com/fishing-boat-world/aquaculture-world/vessel-review-havfarm-1-mammoth-semi-submersible-exposed-aquaculture-pen-arrives-in-norway/
+- Wang y otros 2012, nutrientes de salmonicultura (Aquaculture Environment Interactions 2:267–283) https://int-res.com/abstracts/aei/v2/n3/p267-283
+- Fossberg y otros 2018, huiro en IMTA (Frontiers in Marine Science) https://www.frontiersin.org/articles/10.3389/fmars.2018.00418/full
+- Nofima 2018, smolt grande no siempre es mejor (CtrlAQUA) https://nofima.com/results/large-smolt-not-always-best/
+- The Fish Site 2020, economía del post-smolt en tierra https://thefishsite.com/articles/study-assesses-optimal-weights-for-smolt-transfer

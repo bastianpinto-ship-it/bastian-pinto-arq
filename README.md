@@ -2,6 +2,9 @@
 
 Portafolio de **Bastián Pinto Gallardo**: arquitectura, investigación territorial y visualización de datos.
 
+[![Síntesis del atlas de la salmonicultura](proyectos/atlas-salmonicultura/img/sintesis.jpg)](proyectos/atlas-salmonicultura/)
+
+- **[Atlas de la salmonicultura en Chile](proyectos/atlas-salmonicultura/)** · 18 láminas, modelo Rhino, fuentes y código Python.
 - **Chile Environmental Atlas**: atlas interactivo con seis láminas, mapas, filtros, series e hipótesis IMTA, derivado de la tesis «Infraestructura regenerativa: Pontón mitigador como solución basada en el sistema multitrófico para la salmonicultura de Aysén».
 - **Cerrillos · Space Syntax**: [cuatro láminas de investigación urbana](proyectos/cerrillos-space-syntax/), en español e inglés, con PNG y PDF descargables.
 - **Manual de Space Syntax — Cerrillos**: enlace al repositorio académico existente. Aplicación del caso en construcción.
