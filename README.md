@@ -1,33 +1,31 @@
-# Bastián Pinto ARQ
+# Bastián Pinto Gallardo
 
-Portafolio de **Bastián Pinto Gallardo**: arquitectura, investigación territorial y visualización de datos.
+**Arquitecto · Magíster Integrado en Diseño Arquitectónico · USACH**
 
-[![Mar concesionado · Maqueta 02](proyectos/mar-concesionado/portada.jpg)](proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf)
+Investigo cómo la infraestructura transforma el territorio chileno. Trabajo con cartografía, dibujo técnico y análisis espacial.
 
-**[Mar concesionado · Abrir libro en PDF](proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf)** · Los Lagos, Aysén y Magallanes · 31 páginas · Santiago, 2026.
+[**Portafolio ↗**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/)　 /　 [Proyectos](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/#proyectos)　 /　 [Artículos](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/#articulos)　 /　 [Ideas](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/#ideas)
 
-[![Síntesis del atlas de la salmonicultura](proyectos/atlas-salmonicultura/img/sintesis.jpg)](proyectos/atlas-salmonicultura/)
+## Proyectos
 
-- **[Atlas de la salmonicultura en Chile](proyectos/atlas-salmonicultura/)** · 18 láminas, modelo Rhino, fuentes y código Python.
-- **Chile Environmental Atlas**: atlas interactivo con seis láminas, mapas, filtros, series e hipótesis IMTA, derivado de la tesis «Infraestructura regenerativa: Pontón mitigador como solución basada en el sistema multitrófico para la salmonicultura de Aysén».
-- **Cerrillos · Space Syntax**: [cuatro láminas de investigación urbana](proyectos/cerrillos-space-syntax/), en español e inglés, con PNG y PDF descargables.
-- **Manual de Space Syntax — Cerrillos**: [conceptos y métodos de análisis urbano](https://github.com/bastianpinto-ship-it/spacesyntax-manual). Aplicación a Cerrillos en desarrollo.
+<table>
+<tr><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf"><img src="proyectos/mar-concesionado/portada.jpg" alt="Mar concesionado" width="100%"><br><strong>Mar concesionado</strong></a><br><sub>Libro · PDF · 2026 · Bastián Pinto Gallardo</sub><br>1.318 concesiones de Los Lagos, Aysén y Magallanes dibujadas a la misma escala.</td><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/atlas/"><img src="assets/atlas-aysen.png" alt="Chile Environmental Atlas" width="100%"><br><strong>Chile Environmental Atlas</strong></a><br><sub>Atlas interactivo · 2026 · Bastián Pinto Gallardo</sub><br>Seis láminas y un mapa interactivo sobre industria y acuicultura en Chile.</td><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/cerrillos-space-syntax/"><img src="proyectos/cerrillos-space-syntax/laminas/es/lamina_01_integracion.png" alt="Cerrillos · Space Syntax" width="100%"><br><strong>Cerrillos · Space Syntax</strong></a><br><sub>Investigación urbana · 2026 · Bastián Pinto Gallardo</sub><br>¿Qué explica la ubicación de los paraderos cuando se considera la red de buses?</td></tr>
+<tr><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/atlas-salmonicultura/"><img src="proyectos/atlas-salmonicultura/img/sintesis.jpg" alt="Atlas de la salmonicultura" width="100%"><br><strong>Atlas de la salmonicultura</strong></a><br><sub>Atlas técnico · 2026 · Bastián Pinto Gallardo</sub><br>De la ova al contenedor refrigerado en 18 láminas y un modelo de Rhino.</td><td width="33%" valign="top"><a href="https://github.com/bastianpinto-ship-it/spacesyntax-manual"><img src="assets/portadas/manual.svg" alt="Manual de Space Syntax" width="100%"><br><strong>Manual de Space Syntax</strong></a><br><sub>Manual académico · 2025 · Bastián Pinto Gallardo</sub><br>Guía de análisis espacial para interpretar la integración, la elección de rutas y la conectividad.</td></tr>
+</table>
 
-Sitio: https://bastianpinto-ship-it.github.io/bastian-pinto-arq/
+## Artículos · EN DESARROLLO
 
-## [Investigación escrita](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/) · EN DESARROLLO
+<table>
+<tr><td width="50%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/campus.html"><img src="investigacion/textos/figura-6.jpg" alt="Del mapa a la fachada" width="100%"><br><strong>Del mapa a la fachada</strong></a><br><sub>Artículo · 2026 · Bastián Pinto Gallardo</sub><br>Dos mapas de edificios cambian la lectura de 68 tramos de calle en torno a la USACH.</td><td width="50%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/ponton.html"><img src="assets/portadas/ponton.svg" alt="Entre la pasarela y el cultivo" width="100%"><br><strong>Entre la pasarela y el cultivo</strong></a><br><sub>Artículo · 2026 · Bastián Pinto Gallardo</sub><br>Cómo el ancho de las calles de agua afecta el trabajo en un pontón multitrófico de Aysén.</td></tr>
+</table>
 
-- [La desigualdad suspendida en el aire](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/desigualdad.html) · Espacio público · Santiago · **EN DESARROLLO**
-- [Santiago traducido](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/lastarria.html) · Historia urbana · Lastarria · **EN DESARROLLO**
-- [Villa Frei para armar](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/villa-frei.html) · Vivienda colectiva · CORVI · **EN DESARROLLO**
-- [Del mapa a la fachada](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/campus.html) · Space Syntax · Estación Central · **EN DESARROLLO**
-- [Entre la pasarela y el cultivo](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/ponton.html) · Arquitectura acuícola · IMTA · **EN DESARROLLO**
+## Ideas de investigación · EN DESARROLLO
 
-## Capturas
+<table>
+<tr><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/villa-frei.html"><img src="assets/portadas/villa-frei.svg" alt="Villa Frei para armar" width="100%"><br><strong>Villa Frei para armar</strong></a><br><sub>Vivienda colectiva · 2026 · Bastián Pinto Gallardo</sub><br>Una maqueta por piezas para explorar cómo se relacionan los bloques y los espacios comunes.</td><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/desigualdad.html"><img src="assets/portadas/desigualdad.svg" alt="La desigualdad suspendida en el aire" width="100%"><br><strong>La desigualdad suspendida en el aire</strong></a><br><sub>Espacio público · 2026 · Bastián Pinto Gallardo</sub><br>Cableado, arbolado y continuidad de las veredas en cuatro comunas de Santiago.</td><td width="33%" valign="top"><a href="https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/textos/lastarria.html"><img src="assets/portadas/lastarria.svg" alt="Santiago traducido" width="100%"><br><strong>Santiago traducido</strong></a><br><sub>Historia urbana · 2026 · Bastián Pinto Gallardo</sub><br>Un recorrido por Lastarria para rastrear cómo se adaptaron modelos arquitectónicos importados.</td></tr>
+</table>
 
-![Los canales de Aysén](assets/atlas-aysen.png)
-![Tiempo productivo](assets/atlas-tiempo.png)
-![Imaginar la regeneración](assets/atlas-imta.png)
+[Caso de estudio del Chile Environmental Atlas](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/chile-environmental-atlas/) · [Análisis de Cerrillos](https://github.com/bastianpinto-ship-it/cerrillos-paraderos) · [Código del portafolio](https://github.com/bastianpinto-ship-it/bastian-pinto-arq)
 
 ## Límites y privacidad
 
